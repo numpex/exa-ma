@@ -153,4 +153,8 @@ The following Exa-MA applications use Freefem++:
 | Demonstrator
 | Planned
 
+| xref:applications/app-freefem-lowrank.adoc[Low-rank compression]
+| Mini App
+| Planned
+
 |===

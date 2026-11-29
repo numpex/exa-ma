@@ -1,0 +1,115 @@
+= Fuel assembly blow
+:page-layout: default
+:page-tags: application, mini-app, app-fuel-assembly
+:page-illustration: fa-solid fa-cube
+:description: Fuel assembly blow - Uncertainty quantification and sensitivity analysis in a multi-physics problem in which several physics solvers are coupled....
+:icons: font
+:page-status: planned
+:page-work-packages: WP6
+
+[.lead]
+Uncertainty quantification and sensitivity analysis in a multi-physics problem in which several physics solvers are coupled.
+
+[.section-gray]
+--
+[discrete]
+== Quick Facts
+
+[.grid.grid-2.gap-2]
+====
+____
+icon:tag[size=2x,role=text-primary] *Type*
+
+Mini App
+____
+
+____
+icon:clock[size=2x,role=text-warning] *Status*
+
+Planned
+____
+
+____
+icon:layer-group[size=2x,role=text-info] *Work Packages*
+
+WP6
+____
+
+____
+icon:boxes-stacked[size=2x,role=text-purple] *Frameworks*
+
+Uranie
+____
+====
+--
+
+
+
+== Overview
+
+Uncertainty quantification and sensitivity analysis in a multi-physics problem in which several physics solvers are coupled.
+
+
+== Technical Stack
+
+=== Frameworks Used
+
+* **Uranie**
+
+=== Parallel Frameworks
+
+* MPI
+
+== Methods & Algorithms
+
+=== WP1: Discretization
+
+* multiphysics coupling
+
+
+
+
+
+=== WP6: Uncertainty Quantification
+
+* sensitivity analysis
+* uncertainty propagation
+
+== Data Flow
+
+=== Inputs
+
+* in-house
+
+=== Outputs
+
+* in-house
+
+== Benchmarking
+
+=== Metrics
+
+* Prediction Error
+
+=== Benchmark Scope
+
+* Multi Node
+
+== Timeline
+
+[cols="1,2",options="header"]
+|===
+| Milestone | Date
+
+| Specification Due | N/A
+
+| Prototype Due | N/A
+|===
+
+== Team
+
+*Partners:* EP
+
+*Responsible:* J. Garnier
+
+

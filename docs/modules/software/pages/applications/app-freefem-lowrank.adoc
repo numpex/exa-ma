@@ -1,0 +1,97 @@
+= Low-rank compression
+:page-layout: default
+:page-tags: application, mini-app, app-freefem-lowrank
+:page-illustration: fa-solid fa-cube
+:description: Low-rank compression - Benchmark low-rank compression techniques for a high-frequency acoustic BEM problem...
+:icons: font
+:page-status: planned
+:page-work-packages: WP1, WP3
+
+[.lead]
+Benchmark low-rank compression techniques for a high-frequency acoustic BEM problem
+
+[.section-gray]
+--
+[discrete]
+== Quick Facts
+
+[.grid.grid-2.gap-2]
+====
+____
+icon:tag[size=2x,role=text-primary] *Type*
+
+Mini App
+____
+
+____
+icon:clock[size=2x,role=text-warning] *Status*
+
+Planned
+____
+
+____
+icon:layer-group[size=2x,role=text-info] *Work Packages*
+
+WP1, WP3
+____
+
+____
+icon:boxes-stacked[size=2x,role=text-purple] *Frameworks*
+
+Freefem++
+____
+====
+--
+
+
+
+== Overview
+
+Benchmark low-rank compression techniques for a high-frequency acoustic BEM problem
+
+
+== Technical Stack
+
+=== Frameworks Used
+
+* **Freefem++**
+
+
+== Methods & Algorithms
+
+
+
+=== WP3: Solvers
+
+* low-rank
+* dense  hierarchical (H) Matrix
+
+
+
+
+
+== Benchmarking
+
+
+=== Benchmark Scope
+
+* Single Node
+
+== Timeline
+
+[cols="1,2",options="header"]
+|===
+| Milestone | Date
+
+| Specification Due | N/A
+
+| Prototype Due | N/A
+|===
+
+== Team
+
+*Partners:* Sorbonne U, Inria PARIS
+
+*Responsible:* P.-H. Tournier
+
+

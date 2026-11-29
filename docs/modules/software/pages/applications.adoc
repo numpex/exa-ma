@@ -20,13 +20,13 @@ Exa-MA applications are benchmarks and demonstrators that exercise the capabilit
 [.grid.grid-2.gap-2]
 ====
 ____
-icon:rocket[size=2x,role=text-primary] *31 Applications*
+icon:rocket[size=2x,role=text-primary] *34 Applications*
 
-11 ready for benchmarking
+12 ready for benchmarking
 ____
 
 ____
-icon:cube[size=2x,role=text-info] *14 Mini-Apps*
+icon:cube[size=2x,role=text-info] *17 Mini-Apps*
 
 Focused benchmarks testing specific algorithms
 ____
@@ -174,6 +174,18 @@ ____
 | Mini App
 | Feel++, MMG/ParMMG| icon:clock[role=text-warning,title=planned]| WP1
 
+| xref:applications/app-fuel-assembly.adoc[Fuel assembly blow]
+| Mini App
+| Uranie| icon:clock[role=text-warning,title=planned]| WP6
+
+| xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser]
+| Mini App
+| Uranie| icon:check-circle[role=text-success,title=Benchmark Ready]| WP6
+
+| xref:applications/app-freefem-lowrank.adoc[Low-rank compression]
+| Mini App
+| Freefem++| icon:clock[role=text-warning,title=planned]| WP1, WP3
+
 |===
 --
 
@@ -209,6 +221,8 @@ These applications are ready for performance evaluation on HPC systems:
 | xref:applications/app-composyx-diffusion.adoc[*Diffusion, 3D, weak scaling*] icon:check-circle[role=text-success]
 | Weak scalability of an unstructued FEM heterogeneous diffusion equation in a
 3D stratified medium.| Composyx| weak-scalability, gpu-acceleration
+| xref:applications/app-buice-eaton.adoc[*RANS simulation of the Buice Eaton 2D diffuser*] icon:check-circle[role=text-success]
+| Uncertainty propagation of k-epsilon turbulence model parameters| Uranie| N/A
 |===
 --
 
@@ -285,6 +299,12 @@ icon:cube[role=text-info] *Mini Apps*
 
 * xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg] — Feel++, MMG/ParMMG
 
+* xref:applications/app-fuel-assembly.adoc[Fuel assembly blow] — Uranie
+
+* xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser] icon:check-circle[role=text-success,title=Ready] — Uranie
+
+* xref:applications/app-freefem-lowrank.adoc[Low-rank compression] — Freefem++
+
 
 --
 
@@ -323,6 +343,7 @@ icon:cube[role=text-info] *Mini Apps*
 
 * xref:applications/app-freefem-parmmg.adoc[Fichera corner] (Extended Mini App) icon:check-circle[role=text-success]
 * xref:applications/app-freefem-shape-opt-fem.adoc[Shape Opt FEM] (Demonstrator)
+* xref:applications/app-freefem-lowrank.adoc[Low-rank compression] (Mini App)
 
 *GeoS*
 
@@ -386,6 +407,11 @@ icon:cube[role=text-info] *Mini Apps*
 * xref:applications/app-scimba-shape-opt-nn.adoc[Shape Opt NN] (Demonstrator)
 * xref:applications/app-scimba-plasma.adoc[Plasma NN] (Mini App)
 * xref:applications/app-scimba-hybrid.adoc[Hybrid  numerics] (Demonstrator)
+
+*Uranie*
+
+* xref:applications/app-fuel-assembly.adoc[Fuel assembly blow] (Mini App)
+* xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser] (Mini App) icon:check-circle[role=text-success]
 
 *Zellij*
 

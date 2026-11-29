@@ -213,6 +213,7 @@ These frameworks power the following Exa-MA applications:
 * xref:frameworks/freefempp.adoc[Freefem++]
 ** xref:applications/app-freefem-parmmg.adoc[Fichera corner]
 ** xref:applications/app-freefem-shape-opt-fem.adoc[Shape Opt FEM]
+** xref:applications/app-freefem-lowrank.adoc[Low-rank compression]
 
 * xref:frameworks/zellij.adoc[Zellij]
 ** xref:applications/app-zellij.adoc[Zellij]
@@ -235,6 +236,10 @@ These frameworks power the following Exa-MA applications:
 
 * xref:frameworks/composyx.adoc[Composyx]
 ** xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling]
+
+* xref:frameworks/uranie.adoc[Uranie]
+** xref:applications/app-fuel-assembly.adoc[Fuel assembly blow]
+** xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser]
 
 --
 

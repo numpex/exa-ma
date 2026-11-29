@@ -1,0 +1,94 @@
+= RANS simulation of the Buice Eaton 2D diffuser
+:page-layout: default
+:page-tags: application, mini-app, app-buice-eaton
+:page-illustration: fa-solid fa-cube
+:description: RANS simulation of the Buice Eaton 2D diffuser - Uncertainty propagation of k-epsilon turbulence model parameters...
+:icons: font
+:page-status: benchmark-ready
+:page-work-packages: WP6
+
+[.lead]
+Uncertainty propagation of k-epsilon turbulence model parameters
+
+[.section-gray]
+--
+[discrete]
+== Quick Facts
+
+[.grid.grid-2.gap-2]
+====
+____
+icon:tag[size=2x,role=text-primary] *Type*
+
+Mini App
+____
+
+____
+icon:check-circle[size=2x,role=text-success] *Status*
+
+Benchmark Ready
+____
+
+____
+icon:layer-group[size=2x,role=text-info] *Work Packages*
+
+WP6
+____
+
+____
+icon:boxes-stacked[size=2x,role=text-purple] *Frameworks*
+
+Uranie
+____
+====
+--
+
+
+[NOTE]
+====
+icon:check-circle[role=text-success] This application is **benchmark-ready** and can be used for performance evaluation.
+====
+
+== Overview
+
+Uncertainty propagation of k-epsilon turbulence model parameters
+
+
+== Technical Stack
+
+=== Frameworks Used
+
+* **Uranie**
+
+
+== Methods & Algorithms
+
+
+
+
+
+
+=== WP6: Uncertainty Quantification
+
+* uncertainty propagation
+
+
+
+== Timeline
+
+[cols="1,2",options="header"]
+|===
+| Milestone | Date
+
+| Specification Due | N/A
+
+| Prototype Due | N/A
+|===
+
+== Team
+
+*Partners:* CEA
+
+*Responsible:* C. Gauchy
+
+
