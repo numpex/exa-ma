@@ -411,6 +411,15 @@ MathJax.Hub.Config({
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="applications/app-feelpp-parmmg.html">Parallel remeshing with ParMmg</a>
   </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="applications/app-fuel-assembly.html">Fuel assembly blow</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="applications/app-buice-eaton.html">RANS simulation of the Buice Eaton 2D diffuser</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="applications/app-freefem-lowrank.html">Low-rank compression</a>
+  </li>
 </ul>
   </li>
 </ul>
@@ -458,17 +467,17 @@ MathJax.Hub.Config({
 <div class="quoteblock">
 <blockquote>
 <div class="paragraph">
-<p><span class="icon text-primary"><i class="fa fa-rocket fa-2x"></i></span> <strong>31 Applications</strong></p>
+<p><span class="icon text-primary"><i class="fa fa-rocket fa-2x"></i></span> <strong>34 Applications</strong></p>
 </div>
 <div class="paragraph">
-<p>11 ready for benchmarking</p>
+<p>12 ready for benchmarking</p>
 </div>
 </blockquote>
 </div>
 <div class="quoteblock">
 <blockquote>
 <div class="paragraph">
-<p><span class="icon text-info"><i class="fa fa-cube fa-2x"></i></span> <strong>14 Mini-Apps</strong></p>
+<p><span class="icon text-info"><i class="fa fa-cube fa-2x"></i></span> <strong>17 Mini-Apps</strong></p>
 </div>
 <div class="paragraph">
 <p>Focused benchmarks testing specific algorithms</p>
@@ -730,6 +739,27 @@ MathJax.Hub.Config({
 <td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon text-warning"><i class="fa fa-clock" title="planned"></i></span></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">WP1</p></td>
 </tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="applications/app-fuel-assembly.html" class="xref page">Fuel assembly blow</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mini App</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Uranie</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon text-warning"><i class="fa fa-clock" title="planned"></i></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">WP6</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="applications/app-buice-eaton.html" class="xref page">RANS simulation of the Buice Eaton 2D diffuser</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mini App</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Uranie</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon text-success"><i class="fa fa-check-circle" title="Benchmark Ready"></i></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">WP6</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="applications/app-freefem-lowrank.html" class="xref page">Low-rank compression</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mini App</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Freefem++</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="icon text-warning"><i class="fa fa-clock" title="planned"></i></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">WP1, WP3</p></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -816,6 +846,12 @@ MathJax.Hub.Config({
 3D stratified medium.</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Composyx</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">weak-scalability, gpu-acceleration</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="applications/app-buice-eaton.html" class="xref page"><strong>RANS simulation of the Buice Eaton 2D diffuser</strong></a> <span class="icon text-success"><i class="fa fa-check-circle"></i></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Uncertainty propagation of k-epsilon turbulence model parameters</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Uranie</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">N/A</p></td>
 </tr>
 </tbody>
 </table>
@@ -933,6 +969,15 @@ MathJax.Hub.Config({
 <li>
 <p><a href="applications/app-feelpp-parmmg.html" class="xref page">Parallel remeshing with ParMmg</a> — Feel++, MMG/ParMMG</p>
 </li>
+<li>
+<p><a href="applications/app-fuel-assembly.html" class="xref page">Fuel assembly blow</a> — Uranie</p>
+</li>
+<li>
+<p><a href="applications/app-buice-eaton.html" class="xref page">RANS simulation of the Buice Eaton 2D diffuser</a> <span class="icon text-success"><i class="fa fa-check-circle" title="Ready"></i></span> — Uranie</p>
+</li>
+<li>
+<p><a href="applications/app-freefem-lowrank.html" class="xref page">Low-rank compression</a> — Freefem++</p>
+</li>
 </ul>
 </div>
 </div>
@@ -1022,6 +1067,9 @@ MathJax.Hub.Config({
 </li>
 <li>
 <p><a href="applications/app-freefem-shape-opt-fem.html" class="xref page">Shape Opt FEM</a> (Demonstrator)</p>
+</li>
+<li>
+<p><a href="applications/app-freefem-lowrank.html" class="xref page">Low-rank compression</a> (Mini App)</p>
 </li>
 </ul>
 </div>
@@ -1193,6 +1241,19 @@ MathJax.Hub.Config({
 </ul>
 </div>
 <div class="paragraph">
+<p><strong>Uranie</strong></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="applications/app-fuel-assembly.html" class="xref page">Fuel assembly blow</a> (Mini App)</p>
+</li>
+<li>
+<p><a href="applications/app-buice-eaton.html" class="xref page">RANS simulation of the Buice Eaton 2D diffuser</a> (Mini App) <span class="icon text-success"><i class="fa fa-check-circle"></i></span></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
 <p><strong>Zellij</strong></p>
 </div>
 <div class="ulist">
@@ -1323,6 +1384,16 @@ MathJax.Hub.Config({
   </div>
 </a>
 </div>
+                            <div class="application"><a class="page-card application" href="applications/app-fuel-assembly.html">
+  <div class="page-card-illustration">
+        <i class="fa-solid fa-cube"></i>
+  </div>
+  <div class="page-card-body">
+    <h4>Fuel assembly blow</h4>
+    <p class="page-card-description">Fuel assembly blow - Uncertainty quantification and sensitivity analysis in a multi-physics problem in which several physics solvers are coupled....</p>
+  </div>
+</a>
+</div>
                             <div class="application"><a class="page-card application" href="applications/app-feelpp-hifimagnet-optcontrol.html">
   <div class="page-card-illustration">
         <i class="fa-solid fa-cubes"></i>
@@ -1383,6 +1454,16 @@ MathJax.Hub.Config({
   </div>
 </a>
 </div>
+                            <div class="application"><a class="page-card application" href="applications/app-freefem-lowrank.html">
+  <div class="page-card-illustration">
+        <i class="fa-solid fa-cube"></i>
+  </div>
+  <div class="page-card-body">
+    <h4>Low-rank compression</h4>
+    <p class="page-card-description">Low-rank compression - Benchmark low-rank compression techniques for a high-frequency acoustic BEM problem...</p>
+  </div>
+</a>
+</div>
                             <div class="application"><a class="page-card application" href="applications/app-cgal-autorefine.html">
   <div class="page-card-illustration">
         <i class="fa-solid fa-cube"></i>
@@ -1440,6 +1521,16 @@ MathJax.Hub.Config({
   <div class="page-card-body">
     <h4>Preconditioning systems arising from discrete fracture networks</h4>
     <p class="page-card-description">Preconditioning systems arising from discrete fracture networks - Test numerical and algorithm performance of PETSc preconditioners...</p>
+  </div>
+</a>
+</div>
+                            <div class="application"><a class="page-card application" href="applications/app-buice-eaton.html">
+  <div class="page-card-illustration">
+        <i class="fa-solid fa-cube"></i>
+  </div>
+  <div class="page-card-body">
+    <h4>RANS simulation of the Buice Eaton 2D diffuser</h4>
+    <p class="page-card-description">RANS simulation of the Buice Eaton 2D diffuser - Uncertainty propagation of k-epsilon turbulence model parameters...</p>
   </div>
 </a>
 </div>
