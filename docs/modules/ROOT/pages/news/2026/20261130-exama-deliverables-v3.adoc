@@ -1,0 +1,25 @@
+= Exa-MA 2026 deliverables, v3.0.0
+:page-tags: resource,news2026
+:page-parent: news.adoc
+:parent-catalogs: exama-home
+:page-illustration: fa-solid fa-file-lines
+:description: Download the 2026 Exa-MA project report, standalone chapters and software framework fiches.
+:sectnums!:
+
+[.grid.grid-sidebar-main.gap-3]
+====
+image::news/2026/exama-deliverables-v3-cover.png[Cover of the Exa-MA 2026 deliverables collection,280,role="img-fluid img-shadow",link=../../_attachments/deliverables/v3.0.0/exa-ma-deliverables.pdf]
+
+--
+[.lead]
+Exa-MA has published its 2026 deliverables. The complete report covers the year's research, software releases, benchmarking, application co-design, training and project activity.
+
+The report records 18 international peer-reviewed papers published in 2026 and public releases for 11 of the 13 software families it documents, including Feel++ 0.112.0 and Scimba 1.4.0. The Exa-DI chapter covers Ktirio Urban Building, FUnTiDES and Samurai.
+
+The introduction maps the chapters to the contractual deliverables. Separate PDFs cover the D0.2 activity report, the WP1–WP7 contributions and application demonstrators co-designed with Exa-DI. The collection also includes individual software framework fiches and ZIP bundles of the work package reports and framework fiches.
+
+xref:deliverables.adoc#deliverables-v3[Download the 2026 deliverables →]
+
+xref:news/2026/20261130-numpex-newsletter-highlights.adoc[Explore three research highlights →]
+--
+====

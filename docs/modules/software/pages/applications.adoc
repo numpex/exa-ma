@@ -9,420 +9,87 @@
 :icons: font
 :sectnums!:
 
+include::ROOT:partial$report-metrics.adoc[]
+
 [.lead]
-Exa-MA applications are benchmarks and demonstrators that exercise the capabilities of our frameworks at scale. They range from focused mini-apps testing specific algorithms to full demonstrators combining multiple work packages.
+The {exama-report-version} application catalogue contains focused mini-apps and extended mini-apps that combine methods or stages of a workflow. The Exa-DI co-design chapter on the xref:ROOT:deliverables.adoc[deliverables page] presents the PC5 demonstrators.
 
-[.section-gray]
---
-[discrete]
-== At a Glance
+== Application Catalogue
 
-[.grid.grid-2.gap-2]
-====
-____
-icon:rocket[size=2x,role=text-primary] *34 Applications*
+Of the *{exama-applications} entries*, {exama-applications-measured} report measurements for their own case, {exama-applications-pending} have results still to report, and {exama-applications-grouped} groups cases counted elsewhere.
 
-12 ready for benchmarking
-____
-
-____
-icon:cube[size=2x,role=text-info] *17 Mini-Apps*
-
-Focused benchmarks testing specific algorithms
-____
-
-____
-icon:cubes[size=2x,role=text-success] *7 Extended Mini-Apps*
-
-Multi-WP benchmarks with broader scope
-____
-
-____
-icon:desktop[size=2x,role=text-warning] *10 Demonstrators*
-
-Full-scale application showcases
-____
-====
---
-
-[.section-white]
---
-[discrete]
-== Application Status
-
-[.striped,cols="2,2,2,1,2",options="header"]
+[.striped,cols="3,2,3,2,2",options="header"]
 |===
-| Application | Type | Frameworks | Status | Work Packages
-
-| xref:applications/app-feelpp-discr-1.adoc[Discretization]
-| Extended Mini App
-| Feel++, PETSc| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1, WP3
-
-| xref:applications/app-feelpp-distance.adoc[Distance]
-| Mini App
-| Feel++| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1
-
-| xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis]
-| Extended Mini App
-| Feel++, PETSc...| icon:clock[role=text-warning,title=planned]| WP2, WP1, WP3
-
-| xref:applications/app-feelpp-rb.adoc[Reduced Basis]
-| Extended Mini App
-| Feel++| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1, WP2, WP3
-
-| xref:applications/app-feelpp-toolbox.adoc[Test Feel++ toolboxes at scale]
-| Demonstrator
-| Feel++| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1, WP3
-
-| xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks]
-| Mini App
-| HPDDM, PETSc...| icon:check-circle[role=text-success,title=Benchmark Ready]| WP3
-
-| xref:applications/app-freefem-parmmg.adoc[Fichera corner]
-| Extended Mini App
-| Freefem++, MMG/ParMMG...| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1, WP3
-
-| xref:applications/app-zellij.adoc[Zellij]
-| Mini App
-| Zellij| icon:clock[role=text-warning,title=planned]| WP5
-
-| xref:applications/app-eki.adoc[EKI]
-| Mini App
-| PETSc, GeoS| icon:clock[role=text-warning,title=planned]| WP4
-
-| xref:applications/app-freefem-shape-opt-fem.adoc[Shape Opt FEM]
-| Demonstrator
-| Freefem++| icon:clock[role=text-warning,title=planned]| WP5
-
-| xref:applications/app-scimba-shape-opt-nn.adoc[Shape Opt NN]
-| Demonstrator
-| Scimba| icon:clock[role=text-warning,title=planned]| WP5
-
-| xref:applications/app-scimba-plasma.adoc[Plasma NN]
-| Mini App
-| Scimba| icon:clock[role=text-warning,title=planned]| WP2
-
-| xref:applications/app-scimba-hybrid.adoc[Hybrid  numerics]
-| Demonstrator
-| Scimba| icon:clock[role=text-warning,title=planned]| WP2
-
-| xref:applications/app-feelpp-thermomeca-1.adoc[thermomeca]
-| Demonstrator
-| Feel++| icon:clock[role=text-warning,title=planned]| WP1, WP3
-
-| xref:applications/app-feelpp-ktirio-geom.adoc[Terrain Generation]
-| Demonstrator
-| Feel++, CGAL| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1
-
-| xref:applications/app-cgal-autorefine.adoc[Mesh autorefinement]
-| Mini App
-| CGAL| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1
-
-| xref:applications/app-cgal-cdt2.adoc[Constrained Delaunay Triangulation 2D]
-| Mini App
-| CGAL| icon:clock[role=text-warning,title=planned]| WP1
-
-| xref:applications/app-cgal-ccdt3.adoc[Conforming Constrained Delaunay Triangulation 3D]
-| Mini App
-| CGAL| icon:clock[role=text-warning,title=planned]| WP1
-
-| xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners]
-| Mini App
-| PETSc, HPDDM...| icon:clock[role=text-warning,title=planned]| WP3
-
-| xref:applications/app-feelpp-thermoelectric-1.adoc[Thermoelectric Coupling]
-| Demonstrator
-| Feel++| icon:check-circle[role=text-success,title=Benchmark Ready]| WP1
-
-| xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet]
-| Extended Mini App
-| Feel++, PETSc...| icon:clock[role=text-warning,title=planned]| WP1, WP3, WP7
-
-| xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion]
-| Extended Mini App
-| Feel++, PETSc/TAO...| icon:clock[role=text-warning,title=planned]| WP1, WP2, WP3, WP4, WP6
-
-| xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control]
-| Extended Mini App
-| Feel++, PETSc/TAO...| icon:clock[role=text-warning,title=planned]| WP1, WP2, WP3, WP5, WP6
-
-| xref:applications/app-samurai-burgers-2d.adoc[Adaptive Burgers 2D, weak scaling]
-| Mini App
-| Samurai| icon:clock[role=text-warning,title=planned]| WP1
-
-| xref:applications/app-samurai-euler-dmr.adoc[Double Mach reflection, strong scaling and scaled-resolution series]
-| Mini App
-| Samurai| icon:clock[role=text-warning,title=planned]| WP1
-
-| xref:applications/app-samurai-cwipi.adoc[high-order multistep coupling for solid -- fluid conjugate heat transfer]
-| Mini App
-| PETSc, Samurai| icon:clock[role=text-warning,title=planned]| WP1
-
-| xref:applications/app-kinetic-moment-closure.adoc[Learned closure of the five-moment kinetic system]
-| Demonstrator
-| PyTorch| icon:clock[role=text-warning,title=planned]| WP2
-
-| xref:applications/app-parabolic-terminal-constraint.adoc[Exact terminal constraint for parabolic PDEs]
-| Demonstrator
-| PyTorch| icon:clock[role=text-warning,title=planned]| WP2
-
-| xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling]
-| Demonstrator
-| Composyx| icon:check-circle[role=text-success,title=Benchmark Ready]| WP3
-
-| xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg]
-| Mini App
-| Feel++, MMG/ParMMG| icon:clock[role=text-warning,title=planned]| WP1
-
-| xref:applications/app-fuel-assembly.adoc[Fuel assembly blow]
-| Mini App
-| Uranie| icon:clock[role=text-warning,title=planned]| WP6
-
-| xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser]
-| Mini App
-| Uranie| icon:check-circle[role=text-success,title=Benchmark Ready]| WP6
-
-| xref:applications/app-freefem-lowrank.adoc[Low-rank compression]
-| Mini App
-| Freefem++| icon:clock[role=text-warning,title=planned]| WP1, WP3
+| Application | Type | Frameworks | Catalogue stage | Work packages
+| xref:applications/app-feelpp-discr-1.adoc[Discretization] | Extended mini-app | Feel++, PETSc | Benchmark ready | WP1, WP3
+| xref:applications/app-feelpp-distance.adoc[Distance] | Mini-app | Feel++ | Benchmark ready | WP1
+| xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis] | Extended mini-app | Feel++, PETSc, pytorch | Implementation in progress | WP2, WP1, WP3
+| xref:applications/app-feelpp-rb.adoc[Reduced Basis] | Extended mini-app | Feel++ | Benchmark ready | WP1, WP2, WP3
+| xref:applications/app-feelpp-io.adoc[Parallel I/O at scale] | Mini-app | Feel++, PETSc | Benchmark ready | WP1
+| xref:applications/app-feelpp-toolbox.adoc[Test Feel++ toolboxes at scale] | Extended mini-app | Feel++ | Benchmark ready | WP1, WP3
+| xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] | Mini-app | HPDDM, PETSc, MUMPS, PaStiX | Benchmark ready | WP3
+| xref:applications/app-freefem-parmmg.adoc[Fichera corner] | Extended mini-app | Freefem++, MMG/ParMMG, PETSc | Benchmark ready | WP1, WP3
+| xref:applications/app-zellij.adoc[Zellij] | Mini-app | Zellij | Brainstorming | WP5
+| xref:applications/app-eki.adoc[EKI] | Mini-app | PETSc, GeoS | Spec only | WP4
+| xref:applications/app-freefem-shape-opt-fem.adoc[Shape Opt FEM] | Mini-app | Freefem++ | Brainstorming | WP5
+| xref:applications/app-scimba-shape-opt-nn.adoc[Shape Opt NN] | Mini-app | Scimba | Brainstorming | WP5
+| xref:applications/app-scimba-plasma.adoc[Plasma NN] | Mini-app | Scimba | Implementation in progress | WP2
+| xref:applications/app-scimba-hybrid.adoc[Hybrid  numerics] | Mini-app | Scimba | Status missing | WP2
+| xref:applications/app-feelpp-thermomeca-1.adoc[thermomeca] | Extended mini-app | Feel++ | Implementation in progress | WP1, WP3
+| xref:applications/app-feelpp-ktirio-geom.adoc[Terrain Generation] | Mini-app | Ktirio-Geom, Feel++, CGAL | Benchmark ready | WP1
+| xref:applications/app-cgal-autorefine.adoc[Mesh autorefinement] | Mini-app | CGAL | Benchmark ready | WP1
+| xref:applications/app-cgal-cdt2.adoc[Constrained Delaunay Triangulation 2D] | Mini-app | CGAL | Brainstorming | WP1
+| xref:applications/app-cgal-ccdt3.adoc[Conforming Constrained Delaunay Triangulation 3D] | Mini-app | CGAL | Brainstorming | WP1
+| xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners] | Mini-app | PETSc, HPDDM, MUMPS | Implementation in progress | WP3
+| xref:applications/app-feelpp-thermoelectric-1.adoc[Thermoelectric Coupling] | Extended mini-app | Feel++ | Benchmark ready | WP1
+| xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet] | Extended mini-app | Feel++, PETSc, HPDDM | Implementation in progress | WP1, WP3, WP7
+| xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion] | Extended mini-app | Feel++, PETSc/TAO, HPDDM | Spec only | WP1, WP2, WP3, WP4, WP6
+| xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] | Extended mini-app | Feel++, PETSc/TAO, HPDDM, Sage-HPC | Spec only | WP1, WP2, WP3, WP5, WP6
+| xref:applications/app-samurai-burgers-2d.adoc[Adaptive Burgers 2D, weak scaling] | Mini-app | Samurai | Benchmark in progress | WP1
+| xref:applications/app-samurai-euler-dmr.adoc[Double Mach reflection, strong scaling and scaled-resolution series] | Mini-app | Samurai | Benchmark in progress | WP1
+| xref:applications/app-samurai-cwipi.adoc[high-order multistep coupling for solid -- fluid conjugate heat transfer] | Mini-app | PETSc, Samurai | Prototype ready | WP1
+| xref:applications/app-kinetic-moment-closure.adoc[Learned closure of the five-moment kinetic system] | Mini-app | PyTorch | Implementation in progress | WP2
+| xref:applications/app-parabolic-terminal-constraint.adoc[Exact terminal constraint for parabolic PDEs] | Mini-app | PyTorch | Implementation in progress | WP2
+| xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling] | Mini-app | Composyx | Benchmark ready | WP3
+| xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg] | Mini-app | Feel++, MMG/ParMMG | Spec only | WP1
+| xref:applications/app-freefem-lowrank.adoc[Low-rank compression] | Mini-app | Freefem++ | Brainstorming | WP1, WP3
+| xref:applications/app-feelpp-discr-2.adoc[FDA nozzle benchmark] | Extended mini-app | Feel++; PETSc | Repository only | WP1, WP3, WP4
 
 |===
---
 
-[.section-gray]
---
-[discrete]
-== Benchmark-Ready Applications
+[[benchmark-registry]]
+== Benchmark Registry
 
-These applications are ready for performance evaluation on HPC systems:
+Of the *{exama-benchmarks} registered campaigns*, {exama-benchmarks-measured} have reported measurements, including preliminary and earlier results. The other {exama-benchmarks-pending} are planned, in progress or awaiting publication of results.
 
-[.striped,cols="2,3,2,2",options="header"]
+The https://github.com/numpex/exa-ma-d7.1/blob/v3.0.0/data/benchmark-registry-v3.csv[registry for the {exama-report-version} release] provides run configurations, measurement criteria and source links.
+
+[.striped,cols="2,3,3",options="header"]
 |===
-| Application | Description | Frameworks | Metrics
-
-| xref:applications/app-feelpp-discr-1.adoc[*Discretization*] icon:check-circle[role=text-success]
-| Solve a PDE (heat,solid mech) with different discretisation methods from low to high order| Feel++, PETSc| benchmark-verification, strong-scalability...
-| xref:applications/app-feelpp-distance.adoc[*Distance*] icon:check-circle[role=text-success]
-| Compute distance to a range of entities using FMM or BVH| Feel++| analytical-solution-match, strong-scalability...
-| xref:applications/app-feelpp-rb.adoc[*Reduced Basis*] icon:check-circle[role=text-success]
-| Test reduced basis methods and empirical interpolation| Feel++| benchmark-verification, offline-cost...
-| xref:applications/app-feelpp-toolbox.adoc[*Test Feel++ toolboxes at scale*] icon:check-circle[role=text-success]
-| test heat(eye2brain,thermalbridge), elasticity(nafems LE-10), thermoelectric(hifimagnet) and fluid (...| Feel++| time-to-solution, benchmark-verification
-| xref:applications/app-hpddm-dfn.adoc[*Preconditioning systems arising from discrete fracture networks*] icon:check-circle[role=text-success]
-| Test numerical and algorithm performance of PETSc preconditioners| HPDDM, PETSc...| strong-scalability, weak-scalability...
-| xref:applications/app-freefem-parmmg.adoc[*Fichera corner*] icon:check-circle[role=text-success]
-| Test ParMmg performance for distributed anisotropic mesh adaptation| Freefem++, MMG/ParMMG...| strong-scalability, weak-scalability...
-| xref:applications/app-feelpp-ktirio-geom.adoc[*Terrain Generation*] icon:check-circle[role=text-success]
-| Demonstrate the creation of a city mesh including elevation, roads, water bodies and land markers.| Feel++, CGAL| strong-scalability, weak-scalability...
-| xref:applications/app-cgal-autorefine.adoc[*Mesh autorefinement*] icon:check-circle[role=text-success]
-| Test the parallel performance of triangle mesh autorefinement| CGAL| strong-scalability, weak-scalability...
-| xref:applications/app-feelpp-thermoelectric-1.adoc[*Thermoelectric Coupling*] icon:check-circle[role=text-success]
-| Demonstrate thermoelectric coupling in a hight field resistive magnet.| Feel++| time-to-solution, strong-scalability
-| xref:applications/app-composyx-diffusion.adoc[*Diffusion, 3D, weak scaling*] icon:check-circle[role=text-success]
-| Weak scalability of an unstructued FEM heterogeneous diffusion equation in a
-3D stratified medium.| Composyx| weak-scalability, gpu-acceleration
-| xref:applications/app-buice-eaton.adoc[*RANS simulation of the Buice Eaton 2D diffuser*] icon:check-circle[role=text-success]
-| Uncertainty propagation of k-epsilon turbulence model parameters| Uranie| N/A
+| Campaign | Application | Stage
+| `BM-CGAL-AUTOREFINE-01` | xref:applications/app-cgal-autorefine.adoc[Mesh autorefinement] | Results available
+| `BM-CGAL-CCDT3-01` | xref:applications/app-cgal-ccdt3.adoc[Conforming Constrained Delaunay Triangulation 3D] | Proposed benchmark
+| `BM-CGAL-CDT2-01` | xref:applications/app-cgal-cdt2.adoc[Constrained Delaunay Triangulation 2D] | Proposed benchmark
+| `BM-COMPOSYX-DIFF-01` | xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling] | Results available
+| `BM-EKI-01` | xref:applications/app-eki.adoc[EKI] | Proposed benchmark
+| `BM-FEEL-DISCR1-01` | xref:applications/app-feelpp-discr-1.adoc[Discretization] | Results available
+| `BM-FEEL-DISCR2-01` | xref:applications/app-feelpp-discr-2.adoc[FDA nozzle benchmark] | Specification complete
+| `BM-FEEL-DIST-01` | xref:applications/app-feelpp-distance.adoc[Distance] | Historical results, regressions verified
+| `BM-FEEL-HIFI-CTRL-01` | xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] | Proposed benchmark
+| `BM-FEEL-HIFI-INV-01` | xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion] | Proposed benchmark
+| `BM-FEEL-IO-01` | xref:applications/app-feelpp-io.adoc[Parallel I/O at scale] | Results available
+| `BM-FEEL-KTIRIO-01` | xref:applications/app-feelpp-ktirio-geom.adoc[Terrain Generation] | Results available
+| `BM-FEEL-MI300A-01` | xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet] | Implementation in progress
+| `BM-FEEL-NLCRB-01` | xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis] | Implementation in progress (baseline measurements available)
+| `BM-FEEL-RB-01` | xref:applications/app-feelpp-rb.adoc[Reduced Basis] | Configuration available, validation pending
+| `BM-FEEL-THERMOELECTRIC-01` | xref:applications/app-feelpp-thermoelectric-1.adoc[Thermoelectric Coupling] | Results available
+| `BM-FEEL-THERMOMECA-01` | xref:applications/app-feelpp-thermomeca-1.adoc[thermomeca] | Implementation in progress
+| `BM-FF-PARMMG-01` | xref:applications/app-freefem-parmmg.adoc[Fichera corner] | Specification complete
+| `BM-HPDDM-DFN-01` | xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] | Results available (v1.93.0)
+| `BM-KINETIC-CLOSURE-01` | xref:applications/app-kinetic-moment-closure.adoc[Learned closure of the five-moment kinetic system] | Implementation in progress
+| `BM-PARABOLIC-TERMINAL-01` | xref:applications/app-parabolic-terminal-constraint.adoc[Exact terminal constraint for parabolic PDEs] | Implementation in progress
+| `BM-PETSC-MIXED-01` | xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners] | Implementation in progress
+| `BM-SAMURAI-BURGERS-01` | xref:applications/app-samurai-burgers-2d.adoc[Adaptive Burgers 2D, weak scaling] | Executable
+| `BM-SAMURAI-DMR-01` | xref:applications/app-samurai-euler-dmr.adoc[Double Mach reflection, strong scaling and scaled-resolution series] | Executable
+| `BM-SCIMBA-PLASMA-01` | xref:applications/app-scimba-plasma.adoc[Plasma NN] | Proposed benchmark
 |===
---
-
-[.section-white]
---
-[discrete]
-== Applications by Type
-
-icon:desktop[role=text-warning] *Demonstrators*
-
-* xref:applications/app-feelpp-toolbox.adoc[Test Feel++ toolboxes at scale] icon:check-circle[role=text-success,title=Ready] — Feel++
-
-* xref:applications/app-freefem-shape-opt-fem.adoc[Shape Opt FEM] — Freefem++
-
-* xref:applications/app-scimba-shape-opt-nn.adoc[Shape Opt NN] — Scimba
-
-* xref:applications/app-scimba-hybrid.adoc[Hybrid  numerics] — Scimba
-
-* xref:applications/app-feelpp-thermomeca-1.adoc[thermomeca] — Feel++
-
-* xref:applications/app-feelpp-ktirio-geom.adoc[Terrain Generation] icon:check-circle[role=text-success,title=Ready] — Feel++, CGAL
-
-* xref:applications/app-feelpp-thermoelectric-1.adoc[Thermoelectric Coupling] icon:check-circle[role=text-success,title=Ready] — Feel++
-
-* xref:applications/app-kinetic-moment-closure.adoc[Learned closure of the five-moment kinetic system] — PyTorch
-
-* xref:applications/app-parabolic-terminal-constraint.adoc[Exact terminal constraint for parabolic PDEs] — PyTorch
-
-* xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling] icon:check-circle[role=text-success,title=Ready] — Composyx
-
-
-icon:cubes[role=text-success] *Extended Mini Apps*
-
-* xref:applications/app-feelpp-discr-1.adoc[Discretization] icon:check-circle[role=text-success,title=Ready] — Feel++, PETSc
-
-* xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis] — Feel++, PETSc
-
-* xref:applications/app-feelpp-rb.adoc[Reduced Basis] icon:check-circle[role=text-success,title=Ready] — Feel++
-
-* xref:applications/app-freefem-parmmg.adoc[Fichera corner] icon:check-circle[role=text-success,title=Ready] — Freefem++, MMG/ParMMG
-
-* xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet] — Feel++, PETSc
-
-* xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion] — Feel++, PETSc/TAO
-
-* xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] — Feel++, PETSc/TAO
-
-
-icon:cube[role=text-info] *Mini Apps*
-
-* xref:applications/app-feelpp-distance.adoc[Distance] icon:check-circle[role=text-success,title=Ready] — Feel++
-
-* xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] icon:check-circle[role=text-success,title=Ready] — HPDDM, PETSc
-
-* xref:applications/app-zellij.adoc[Zellij] — Zellij
-
-* xref:applications/app-eki.adoc[EKI] — PETSc, GeoS
-
-* xref:applications/app-scimba-plasma.adoc[Plasma NN] — Scimba
-
-* xref:applications/app-cgal-autorefine.adoc[Mesh autorefinement] icon:check-circle[role=text-success,title=Ready] — CGAL
-
-* xref:applications/app-cgal-cdt2.adoc[Constrained Delaunay Triangulation 2D] — CGAL
-
-* xref:applications/app-cgal-ccdt3.adoc[Conforming Constrained Delaunay Triangulation 3D] — CGAL
-
-* xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners] — PETSc, HPDDM
-
-* xref:applications/app-samurai-burgers-2d.adoc[Adaptive Burgers 2D, weak scaling] — Samurai
-
-* xref:applications/app-samurai-euler-dmr.adoc[Double Mach reflection, strong scaling and scaled-resolution series] — Samurai
-
-* xref:applications/app-samurai-cwipi.adoc[high-order multistep coupling for solid -- fluid conjugate heat transfer] — PETSc, Samurai
-
-* xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg] — Feel++, MMG/ParMMG
-
-* xref:applications/app-fuel-assembly.adoc[Fuel assembly blow] — Uranie
-
-* xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser] icon:check-circle[role=text-success,title=Ready] — Uranie
-
-* xref:applications/app-freefem-lowrank.adoc[Low-rank compression] — Freefem++
-
-
---
-
-[.section-gray]
---
-[discrete]
-== Applications by Framework
-
-*CGAL*
-
-* xref:applications/app-feelpp-ktirio-geom.adoc[Terrain Generation] (Demonstrator) icon:check-circle[role=text-success]
-* xref:applications/app-cgal-autorefine.adoc[Mesh autorefinement] (Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-cgal-cdt2.adoc[Constrained Delaunay Triangulation 2D] (Mini App)
-* xref:applications/app-cgal-ccdt3.adoc[Conforming Constrained Delaunay Triangulation 3D] (Mini App)
-
-*Composyx*
-
-* xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling] (Demonstrator) icon:check-circle[role=text-success]
-
-*Feel++*
-
-* xref:applications/app-feelpp-discr-1.adoc[Discretization] (Extended Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-distance.adoc[Distance] (Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis] (Extended Mini App)
-* xref:applications/app-feelpp-rb.adoc[Reduced Basis] (Extended Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-toolbox.adoc[Test Feel++ toolboxes at scale] (Demonstrator) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-thermomeca-1.adoc[thermomeca] (Demonstrator)
-* xref:applications/app-feelpp-ktirio-geom.adoc[Terrain Generation] (Demonstrator) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-thermoelectric-1.adoc[Thermoelectric Coupling] (Demonstrator) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet] (Extended Mini App)
-* xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion] (Extended Mini App)
-* xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] (Extended Mini App)
-* xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg] (Mini App)
-
-*Freefem++*
-
-* xref:applications/app-freefem-parmmg.adoc[Fichera corner] (Extended Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-freefem-shape-opt-fem.adoc[Shape Opt FEM] (Demonstrator)
-* xref:applications/app-freefem-lowrank.adoc[Low-rank compression] (Mini App)
-
-*GeoS*
-
-* xref:applications/app-eki.adoc[EKI] (Mini App)
-
-*HPDDM*
-
-* xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] (Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners] (Mini App)
-* xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet] (Extended Mini App)
-* xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion] (Extended Mini App)
-* xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] (Extended Mini App)
-
-*MMG/ParMMG*
-
-* xref:applications/app-freefem-parmmg.adoc[Fichera corner] (Extended Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg] (Mini App)
-
-*MUMPS*
-
-* xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] (Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners] (Mini App)
-
-*PETSc*
-
-* xref:applications/app-feelpp-discr-1.adoc[Discretization] (Extended Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis] (Extended Mini App)
-* xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] (Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-freefem-parmmg.adoc[Fichera corner] (Extended Mini App) icon:check-circle[role=text-success]
-* xref:applications/app-eki.adoc[EKI] (Mini App)
-* xref:applications/app-petsc-mixed-precision.adoc[Impact of mixed-precision on PETSc solvers and preconditioners] (Mini App)
-* xref:applications/app-feelpp-mi300a-fem.adoc[MI300A high-order finite-element kernels and HiFiMagnet] (Extended Mini App)
-* xref:applications/app-samurai-cwipi.adoc[high-order multistep coupling for solid -- fluid conjugate heat transfer] (Mini App)
-
-*PETSc/TAO*
-
-* xref:applications/app-feelpp-hifimagnet-inverse.adoc[HiFiMagnet thermo-electric parameter inversion] (Extended Mini App)
-* xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] (Extended Mini App)
-
-*PaStiX*
-
-* xref:applications/app-hpddm-dfn.adoc[Preconditioning systems arising from discrete fracture networks] (Mini App) icon:check-circle[role=text-success]
-
-*PyTorch*
-
-* xref:applications/app-kinetic-moment-closure.adoc[Learned closure of the five-moment kinetic system] (Demonstrator)
-* xref:applications/app-parabolic-terminal-constraint.adoc[Exact terminal constraint for parabolic PDEs] (Demonstrator)
-
-*Sage-HPC*
-
-* xref:applications/app-feelpp-hifimagnet-optcontrol.adoc[HiFiMagnet robust optimal operation and control] (Extended Mini App)
-
-*Samurai*
-
-* xref:applications/app-samurai-burgers-2d.adoc[Adaptive Burgers 2D, weak scaling] (Mini App)
-* xref:applications/app-samurai-euler-dmr.adoc[Double Mach reflection, strong scaling and scaled-resolution series] (Mini App)
-* xref:applications/app-samurai-cwipi.adoc[high-order multistep coupling for solid -- fluid conjugate heat transfer] (Mini App)
-
-*Scimba*
-
-* xref:applications/app-scimba-shape-opt-nn.adoc[Shape Opt NN] (Demonstrator)
-* xref:applications/app-scimba-plasma.adoc[Plasma NN] (Mini App)
-* xref:applications/app-scimba-hybrid.adoc[Hybrid  numerics] (Demonstrator)
-
-*Uranie*
-
-* xref:applications/app-fuel-assembly.adoc[Fuel assembly blow] (Mini App)
-* xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser] (Mini App) icon:check-circle[role=text-success]
-
-*Zellij*
-
-* xref:applications/app-zellij.adoc[Zellij] (Mini App)
-
-*pytorch*
-
-* xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis] (Extended Mini App)
-
---
-
-[.applications]
---
---

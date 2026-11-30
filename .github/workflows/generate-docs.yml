@@ -51,6 +51,7 @@ jobs:
         run: |
           uv pip install -e . --system
 
+      # Refresh fiches from the workbook. The public indexes and navigation follow the published deliverable.
       - name: Preview generation (dry run)
         if: github.event.inputs.dry_run == 'true'
         run: |
@@ -62,6 +63,7 @@ jobs:
             -s sheets:${{ env.SHEET_ID }} \
             -o docs/modules/software/pages \
             --antora \
+            -c harvest-config.yaml --no-index --no-nav \
             --dry-run \
             $FILTER_ARGS
 
@@ -73,17 +75,12 @@ jobs:
             FILTER_ARGS="--filter-wp ${{ github.event.inputs.filter_wp }}"
           fi
 
-          CONFIG_ARGS=""
-          if [ -f harvest-config.yaml ]; then
-            CONFIG_ARGS="-c harvest-config.yaml"
-          fi
-
           exa-ma-harvest-software generate \
             -s sheets:${{ env.SHEET_ID }} \
             -o docs/modules/software/pages \
             --antora \
-            $FILTER_ARGS \
-            $CONFIG_ARGS
+            -c harvest-config.yaml --no-index --no-nav \
+            $FILTER_ARGS
 
       - name: Show generated files
         if: github.event.inputs.dry_run != 'true'

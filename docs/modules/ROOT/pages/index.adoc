@@ -80,26 +80,29 @@ xref:results.adoc#highlights-current[View latest highlights →]
 [discrete]
 === Impact at a Glance
 
-[.grid.grid-2.gap-2]
+include::partial$publications-hal.adoc[tag=publication-metrics]
+include::partial$report-metrics.adoc[]
+
+[.grid.grid-fit.gap-2]
 ====
 [.text-center]
 ____
-icon:file-alt[size=2x,role=text-primary] *46* Publications
+icon:file-alt[size=2x,role=text-primary] *xref:publications-hal.adoc[{exama-hal-total}]* Publications since 2023
 ____
 
 [.text-center]
 ____
-icon:cube[size=2x,role=text-success] *16* Software Packages
+icon:cube[size=2x,role=text-success] *xref:software:frameworks.adoc[{exama-frameworks}]* Frameworks with fiches
 ____
 
 [.text-center]
 ____
-icon:network-wired[size=2x,role=text-info] *18* Frameworks
+icon:rocket[size=2x,role=text-info] *xref:software:applications.adoc[{exama-applications}]* Application entries
 ____
 
 [.text-center]
 ____
-icon:users[size=2x,role=text-warning] *55* Person-Years
+icon:chart-line[size=2x,role=text-warning] *xref:software:applications.adoc#benchmark-registry[{exama-benchmarks}]* Registered benchmarks
 ____
 ====
 

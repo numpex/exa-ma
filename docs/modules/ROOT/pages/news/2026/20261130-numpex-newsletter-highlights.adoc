@@ -1,0 +1,52 @@
+= Three Exa-MA highlights for the NumPEx newsletter
+:page-tags: resource,news2026
+:page-parent: news.adoc
+:parent-catalogs: exama-home
+:page-illustration: fa-solid fa-flask
+:description: Exa-MA's newsletter contributions cover solar calculations at city scale, simulations of lattice materials and Composyx benchmarks on EuroHPC.
+:sectnums!:
+
+[.lead]
+Exa-MA proposed three results for the November NumPEx newsletter.
+
+== Solar masks at city scale
+
+[.grid.grid-2.gap-3]
+====
+.Cast shadows near Notre-Dame in the Paris 8 km case. Image by Cemosis, Université de Strasbourg.
+image::ktirio-paris-8km/solar-with.png[Sunlit surfaces in yellow and cast shadows in purple on the mesh around Notre-Dame,role=img-fluid,link=self]
+
+--
+Cemosis ran the Ktirio Urban Building solar-mask calculation for the Paris 8 km case on 32,768 MPI ranks on the EuroHPC Discoverer supercomputer.
+
+xref:highlights/ktirio-paris-8km.adoc[Read the Ktirio Urban Building highlight →]
+--
+====
+
+== Faster simulations of lattice materials
+
+[.grid.grid-2.gap-3]
+====
+.A 108-cell lattice under compression. https://arxiv.org/html/2603.10741v1#S4.F11[Figure 11, Guillet et al.], https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+image::news/2026/lattice-compression-guillet-et-al.png[Simulated deformation of a three-dimensional lattice under compression,role=img-fluid,link=self]
+
+--
+Clément Guillet and colleagues used representative cells to simulate compression in a 3D lattice with 864 cells. The solver ran about five times faster and used roughly half the memory of the standard solver.
+
+xref:highlights/hyperelastic-lattice-structures.adoc[Read the lattice materials highlight →]
+--
+====
+
+== Mixed-precision solvers and Composyx on EuroHPC
+
+[.grid.grid-2.gap-3]
+====
+.Composyx weak-scaling timings on Adastra. https://github.com/numpex/exa-ma-d7.1/releases/download/v2.98.1/exa-ma-wp7.pdf#page=83[Exa-MA Consortium, Figure 4.6], https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+image::concace-mixed-precision/composyx-adastra-weak-scaling.png[Timings by solver phase for seven Composyx preconditioner configurations on Adastra,role=img-fluid,link=self]
+
+--
+CONCACE combined a neural preconditioner with a 64-bit acoustic solver. In a separate Composyx benchmark campaign on JUPITER and LUMI, runs reached 4,096 GPUs.
+
+xref:highlights/concace-mixed-precision.adoc[Read the CONCACE highlight →]
+--
+====

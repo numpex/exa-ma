@@ -1,6 +1,6 @@
 = Arcane
 :page-layout: default
-:page-tags: framework, software, arcane
+:page-tags: arcane
 :page-illustration: fa-solid fa-cube
 :description: Arcane - Exa-MA Framework...
 :icons: font

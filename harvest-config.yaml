@@ -1,0 +1,55 @@
+# Public site scope for the v3.0.0 deliverable.
+# Frameworks: data/frameworks.csv, Include in deliverable.
+# Applications: data/application-reconciliation-v3.csv.
+frameworks:
+  include_only:
+    - cgal
+    - composyx
+    - feelpp
+    - freefempp
+    - funtides
+    - hawen
+    - hpddm
+    - mmg_parmmg
+    - samurai
+    - scimba
+    - trust_platform
+    - uranie
+    - zellij
+applications:
+  include_only:
+    - app-feelpp-discr-1
+    - app-feelpp-distance
+    - app-feelpp-nlcrb
+    - app-feelpp-rb
+    - app-feelpp-io
+    - app-feelpp-toolbox
+    - app-hpddm-dfn
+    - app-freefem-parmmg
+    - app-zellij
+    - app-eki
+    - app-freefem-shape-opt-fem
+    - app-scimba-shape-opt-nn
+    - app-scimba-plasma
+    - app-scimba-hybrid
+    - app-feelpp-thermomeca-1
+    - app-feelpp-ktirio-geom
+    - app-cgal-autorefine
+    - app-cgal-cdt2
+    - app-cgal-ccdt3
+    - app-petsc-mixed-precision
+    - app-feelpp-thermoelectric-1
+    - app-feelpp-mi300a-fem
+    - app-feelpp-hifimagnet-inverse
+    - app-feelpp-hifimagnet-optcontrol
+    - app-samurai-burgers-2d
+    - app-samurai-euler-dmr
+    - app-samurai-cwipi
+    - app-kinetic-moment-closure
+    - app-parabolic-terminal-constraint
+    - app-composyx-diffusion
+    - app-feelpp-parmmg
+    - app-freefem-lowrank
+    - app-feelpp-discr-2
+filter:
+  eligible_only: false

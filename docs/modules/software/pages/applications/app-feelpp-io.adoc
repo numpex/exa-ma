@@ -1,0 +1,16 @@
+= Parallel I/O at scale
+:page-layout: default
+:page-tags: application, mini-app, app-feelpp-io
+:page-illustration: fa-solid fa-cube
+:description: Feel++ mini-app for parallel visualization output and checkpoint I/O.
+:page-status: benchmark-ready
+:page-work-packages: WP1
+
+[.lead]
+This mini-app measures parallel visualization output and exact checkpoint I/O. It times field preparation, geometry output, and field packing and writing separately.
+
+The 2026 campaign measured EnSight Gold output and native HDF5 saves and reloads on Gaya and Discoverer. The fiche reports operation timings and strong- and weak-scaling results for prepartitioned tetrahedral meshes.
+
+* xref:frameworks/feelpp.adoc[Feel++]
+* xref:applications.adoc#benchmark-registry[Benchmark registry]
+* https://github.com/numpex/exa-ma-d7.1/blob/v3.0.0/chapters/applications/specs/app-feelpp-io.tex[Fiche in the v3.0.0 report]

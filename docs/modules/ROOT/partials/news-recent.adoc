@@ -1,4 +1,30 @@
-// Events: 15 recent
+// Events: 17 recent
+
+[.grid.grid-2.gap-2.items-start]
+--
+[.card]
+====
+icon:bullhorn[size=2x,role=text-success] *Exa-MA 2026 deliverables, v3.0.0*
+
+*Nov 30, 2026*
+
+Download the complete report, standalone chapters and software framework fiches.
+
+xref:news/2026/20261130-exama-deliverables-v3.adoc[Read the announcement →]
+====
+
+[.card]
+====
+icon:flask[size=2x,role=text-success] *Three Exa-MA highlights for the NumPEx newsletter*
+
+*Nov 30, 2026*
+
+City-scale solar calculations, faster simulations of lattice materials, and mixed-precision solvers and Composyx benchmarks on EuroHPC.
+
+xref:news/2026/20261130-numpex-newsletter-highlights.adoc[Read the highlights →]
+====
+
+--
 
 [cols="1,5",frame=none,grid=rows]
 |===

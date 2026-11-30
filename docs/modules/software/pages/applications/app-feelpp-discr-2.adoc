@@ -1,0 +1,16 @@
+= FDA nozzle benchmark
+:page-layout: default
+:page-tags: application, extended-mini-app, app-feelpp-discr-2
+:page-illustration: fa-solid fa-cube
+:description: Validation and scaling specification for the FDA nozzle with the Feel++ fluid toolbox.
+:page-status: specification
+:page-work-packages: WP1, WP3, WP4
+
+[.lead]
+This extended mini-app specifies an incompressible Navier–Stokes benchmark for the FDA medical device nozzle with the Feel++ fluid toolbox and PETSc.
+
+The validation protocol compares simulations with FDA measurements at Reynolds numbers from 500 to 6,500. The dedicated run configuration, validation and scaling measurements are pending.
+
+* xref:frameworks/feelpp.adoc[Feel++]
+* xref:applications.adoc#benchmark-registry[Benchmark registry]
+* https://github.com/numpex/exa-ma-d7.1/blob/v3.0.0/chapters/applications/specs/app-feelpp-discr-2.tex[Fiche in the v3.0.0 report]

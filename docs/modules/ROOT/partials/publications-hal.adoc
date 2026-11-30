@@ -1,4 +1,11 @@
 // Total publications: 78
+// tag::publication-metrics[]
+:exama-hal-total: 78
+:exama-hal-journal: 28
+:exama-hal-conference: 17
+:exama-hal-preprints: 28
+:exama-hal-other: 5
+// end::publication-metrics[]
 :sectnums!:
 
 == icon:chart-pie[] Overview
