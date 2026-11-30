@@ -1,16 +1,141 @@
-= MMG / ParMmg
+= MMG/ParMMG
 :page-layout: default
 :page-tags: framework, software, mmg_parmmg
 :page-illustration: fa-solid fa-cube
-:description: Mesh adaptation and distributed anisotropic remeshing with MPI.
+:description: MMG/ParMMG - Exa-MA Framework...
+:icons: font
 :page-work-packages: WP1
 
 [.lead]
-MMG adapts unstructured meshes. ParMmg extends 3D mesh adaptation to distributed-memory systems using MPI.
+MMG/ParMMG is a framework used in the Exa-MA project.
 
-== Applications
+[.section-gray]
+--
+[discrete]
+== Overview
 
-* xref:applications/app-freefem-parmmg.adoc[Fichera corner with FreeFEM++]
-* xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with Feel++]
+[.grid.grid-2.gap-2]
+====
+____
+icon:code-branch[size=2x,role=text-primary] *Repository*
 
-The xref:ROOT:deliverables.adoc[2026 deliverables] include the MMG / ParMmg fiche and describe the two remeshing cases.
+_Not yet available_
+____
+
+____
+icon:file-contract[size=2x,role=text-success] *License*
+
+_Not specified_
+____
+
+____
+icon:book[size=2x,role=text-info] *Documentation*
+
+_Not yet available_
+____
+
+____
+icon:comments[size=2x,role=text-warning] *Discussion*
+
+_Not yet available_
+____
+====
+--
+
+== Exascale Bottlenecks Addressed
+
+`B6` Data management `B7` Exascale algorithms `B9` Resilience, robustness and accuracy `B10` Scientific productivity `B11` Reproducibility and replicability
+
+
+== Criteria Evaluation
+
+=== Packaging
+
+Software should be packaged (preferably using Spack or Guix package formats) and published in public repositories.
+
+* [x] Packages exist
+* [x] Available in Spack
+* [ ] Available in Guix-HPC
+* [ ] Docker image available
+* [ ] Apptainer/Singularity available
+
+
+=== Testing & CI/CD
+
+Software should include validation tests triggered through automated mechanisms.
+
+* [ ] Unit tests exist
+* [x] Continuous Integration configured
+* [ ] CI runs on each release
+* [ ] Benchmarking tests exist
+
+=== Repository & Contributions
+
+* [ ] Public source repository available
+* [ ] Supports contributions via pull requests
+
+
+=== License
+
+Sources should be published under a clearly-identified free software license.
+
+* [ ] License clearly stated
+* [ ] FLOSS license (FSF/OSI conformant)
+* [ ] SPDX identifiers used
+* [ ] REUSE compliant
+
+
+=== Documentation
+
+* [ ] Documentation exists
+* [ ] Easily browsable online
+
+
+=== API Compatibility
+
+* [ ] API changes documented
+* [ ] Semantic versioning used
+* [ ] Release policy defined
+
+== Work Packages
+
+This framework is involved in the following work packages:
+
+=== WP1
+Topics: unstructured mesh, mesh adaptation
+
+
+== Technical Details
+
+*Languages:* C, Fortran
+
+*Parallelism:* MPI
+
+*Data Formats:* in-house format
+
+
+== Partners
+
+*Lead Partner:* Inria BXSO,
+U Grenoble Alpes,
+Sorbonne U
+
+*Consortium:* Inria
+
+== Used by Applications
+
+The following Exa-MA applications use MMG/ParMMG:
+
+[cols="2,2,1",options="header"]
+|===
+| Application | Type | Status
+
+| xref:applications/app-freefem-parmmg.adoc[Fichera corner]
+| Extended Mini App
+| Benchmark Ready
+
+| xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg]
+| Mini App
+| Planned
+
+|===

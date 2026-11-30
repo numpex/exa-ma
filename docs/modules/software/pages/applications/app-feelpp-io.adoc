@@ -1,16 +1,88 @@
-= Parallel I/O at scale
+= Test I/O at large scale
 :page-layout: default
 :page-tags: application, mini-app, app-feelpp-io
 :page-illustration: fa-solid fa-cube
-:description: Feel++ mini-app for parallel visualization output and checkpoint I/O.
+:description: Test I/O at large scale - Exa-MA Application...
+:icons: font
 :page-status: benchmark-ready
 :page-work-packages: WP1
 
 [.lead]
-This mini-app measures parallel visualization output and exact checkpoint I/O. It times field preparation, geometry output, and field packing and writing separately.
+Test I/O at large scale is an application developed as part of the Exa-MA project.
 
-The 2026 campaign measured EnSight Gold output and native HDF5 saves and reloads on Gaya and Discoverer. The fiche reports operation timings and strong- and weak-scaling results for prepartitioned tetrahedral meshes.
+[.section-gray]
+--
+[discrete]
+== Quick Facts
 
-* xref:frameworks/feelpp.adoc[Feel++]
-* xref:applications.adoc#benchmark-registry[Benchmark registry]
-* https://github.com/numpex/exa-ma-d7.1/blob/v3.0.0/chapters/applications/specs/app-feelpp-io.tex[Fiche in the v3.0.0 report]
+[.grid.grid-2.gap-2]
+====
+____
+icon:tag[size=2x,role=text-primary] *Type*
+
+Mini App
+____
+
+____
+icon:check-circle[size=2x,role=text-success] *Status*
+
+Benchmark Ready
+____
+
+____
+icon:layer-group[size=2x,role=text-info] *Work Packages*
+
+WP1
+____
+
+____
+icon:boxes-stacked[size=2x,role=text-purple] *Frameworks*
+
+Feel++, PETSc
+____
+====
+--
+
+
+[NOTE]
+====
+icon:check-circle[role=text-success] This application is **benchmark-ready** and can be used for performance evaluation.
+====
+
+== Overview
+
+
+
+== Technical Stack
+
+=== Frameworks Used
+
+* **Feel++**
+* **PETSc**
+
+=== Parallel Frameworks
+
+* MPI
+
+
+
+
+== Timeline
+
+[cols="1,2",options="header"]
+|===
+| Milestone | Date
+
+| Specification Due | 2025-06-15
+
+| Prototype Due | N/A
+|===
+
+== Team
+
+*Partners:* Unistra
+
+*Responsible:* V. Chabannes; C. Prud'homme
+
+*WP7 Engineer:* Javier Cladellas (UNISTRA)
+

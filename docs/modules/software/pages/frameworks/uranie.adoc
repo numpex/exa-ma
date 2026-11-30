@@ -127,20 +127,3 @@ _Benchmarked in this WP_
 
 *Consortium:* CEA
 
-== Used by Applications
-
-The following Exa-MA applications use Uranie:
-
-[cols="2,2,1",options="header"]
-|===
-| Application | Type | Status
-
-| xref:applications/app-fuel-assembly.adoc[Fuel assembly blow]
-| Mini App
-| Planned
-
-| xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser]
-| Mini App
-| Benchmark Ready
-
-|===

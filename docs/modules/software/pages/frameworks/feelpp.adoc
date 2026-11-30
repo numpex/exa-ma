@@ -179,6 +179,10 @@ The following Exa-MA applications use Feel++:
 | Extended Mini App
 | Benchmark Ready
 
+| xref:applications/app-feelpp-io.adoc[Test I/O at large scale]
+| Mini App
+| Benchmark Ready
+
 | xref:applications/app-feelpp-toolbox.adoc[Test Feel++ toolboxes at scale]
 | Demonstrator
 | Benchmark Ready
