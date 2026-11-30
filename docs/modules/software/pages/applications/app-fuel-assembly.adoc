@@ -1,6 +1,6 @@
 = Fuel assembly blow
 :page-layout: default
-:page-tags: application, mini-app, app-fuel-assembly
+:page-tags: mini-app, app-fuel-assembly
 :page-illustration: fa-solid fa-cube
 :description: Fuel assembly blow - Uncertainty quantification and sensitivity analysis in a multi-physics problem in which several physics solvers are coupled....
 :icons: font

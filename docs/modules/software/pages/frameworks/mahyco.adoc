@@ -1,6 +1,6 @@
 = MaHyCo
 :page-layout: default
-:page-tags: framework, software, mahyco
+:page-tags: mahyco
 :page-illustration: fa-solid fa-cube
 :description: MaHyCo - Exa-MA Framework...
 :icons: font

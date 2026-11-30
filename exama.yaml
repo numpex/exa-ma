@@ -26,11 +26,7 @@ sources:
       - info
       - stat
       - phys
-    years:
-      - 2023
-      - 2024
-      - 2025
-      - 2026
+    # Defaults to every year since the project started in 2023.
 
   # ============================================================
   # GitHub Deliverables

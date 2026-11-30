@@ -1,0 +1,14 @@
+// Source: D0.2, the 2026 output and staffing tables.
+// https://github.com/numpex/exa-ma-d7.1/blob/v3.0.0/chapters/management/year-4.tex
+:exama-report-version: v3.0.0
+:exama-frameworks: 13
+:exama-framework-releases: 11
+:exama-applications: 33
+:exama-applications-measured: 10
+:exama-applications-pending: 22
+:exama-applications-grouped: 1
+:exama-benchmarks: 25
+:exama-benchmarks-measured: 9
+:exama-benchmarks-pending: 16
+:exama-appointments: 31
+:exama-staffing-date: 18 November 2026

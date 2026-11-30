@@ -13,7 +13,7 @@ from pathlib import Path
 
 from . import __version__
 from .config import load_config as load_exama_config, ExaMAConfig
-from .hal import HALFetchError, fetch_publications
+from .hal import DEFAULT_QUERY, DEFAULT_YEARS, HALFetchError, fetch_publications
 from .hal import output_asciidoc as hal_asciidoc
 from .hal import output_json as hal_json
 from .releases import (
@@ -365,15 +365,17 @@ def harvest_all(args: argparse.Namespace) -> int:
 
     if exama_config:
         pub_config = exama_config.get_publications_config()
+        query = pub_config.query
         years = pub_config.years
         domains = pub_config.domains
     else:
+        query = DEFAULT_QUERY
         years = [int(y.strip()) for y in args.years.split(",")]
         domains = [d.strip() for d in args.domains.split(",")] if args.domains else None
 
     hal_output = output_dir / "publications-hal.adoc"
     try:
-        publications = fetch_publications(years=years, domains=domains)
+        publications = fetch_publications(query=query, years=years, domains=domains)
     except HALFetchError as error:
         print(f"Warning: {error}", file=sys.stderr)
         publications = []
@@ -637,8 +639,8 @@ Legacy individual commands (deprecated, use subcommands above):
     hal_parser.add_argument(
         "-y",
         "--years",
-        default="2023,2024,2025",
-        help="Comma-separated years to filter (default: 2023,2024,2025)",
+        default=",".join(map(str, DEFAULT_YEARS)),
+        help="Comma-separated years to filter (default: from 2023 through the current year)",
     )
     hal_parser.add_argument(
         "-d",
@@ -829,8 +831,8 @@ Legacy individual commands (deprecated, use subcommands above):
     all_parser.add_argument(
         "-y",
         "--years",
-        default="2023,2024,2025",
-        help="Comma-separated years for HAL (default: 2023,2024,2025)",
+        default=",".join(map(str, DEFAULT_YEARS)),
+        help="Comma-separated years for HAL (default: from 2023 through the current year)",
     )
     all_parser.add_argument(
         "-d",

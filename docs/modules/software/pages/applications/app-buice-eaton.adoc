@@ -1,6 +1,6 @@
 = RANS simulation of the Buice Eaton 2D diffuser
 :page-layout: default
-:page-tags: application, mini-app, app-buice-eaton
+:page-tags: mini-app, app-buice-eaton
 :page-illustration: fa-solid fa-cube
 :description: RANS simulation of the Buice Eaton 2D diffuser - Uncertainty propagation of k-epsilon turbulence model parameters...
 :icons: font

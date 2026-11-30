@@ -1,0 +1,16 @@
+= MMG / ParMmg
+:page-layout: default
+:page-tags: framework, software, mmg_parmmg
+:page-illustration: fa-solid fa-cube
+:description: Mesh adaptation and distributed anisotropic remeshing with MPI.
+:page-work-packages: WP1
+
+[.lead]
+MMG adapts unstructured meshes. ParMmg extends 3D mesh adaptation to distributed-memory systems using MPI.
+
+== Applications
+
+* xref:applications/app-freefem-parmmg.adoc[Fichera corner with FreeFEM++]
+* xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with Feel++]
+
+The xref:ROOT:deliverables.adoc[2026 deliverables] include the MMG / ParMmg fiche and describe the two remeshing cases.

@@ -36,7 +36,7 @@ HAL_API_URL = "https://api.archives-ouvertes.fr/search/"
 DEFAULT_ANR_PROJECT = "ANR-22-EXNU-0002"
 DEFAULT_QUERY = f"anrProjectReference_s:{DEFAULT_ANR_PROJECT}"
 DEFAULT_DOMAINS = ["math", "info", "stat", "phys"]
-DEFAULT_YEARS = [2023, 2024, 2025]
+DEFAULT_YEARS = list(range(2023, datetime.now().year + 1))
 DEFAULT_ROWS = 100  # Max results per request
 
 # Fields to retrieve from HAL
@@ -600,10 +600,22 @@ def output_asciidoc(
         # Add statistics for full page
         lines.extend(_format_statistics_asciidoc(stats))
     else:
-        # Add statistics comment for partials
-        lines.append(f"// Total publications: {len(formatted)}")
-        lines.append(":sectnums!:")
-        lines.append("")
+        by_type = stats["by_type"]
+        journal = by_type["Article in journal"]
+        conference = by_type["Conference paper"]
+        preprints = by_type["Preprint / unpublished"]
+        lines.extend([
+            f"// Total publications: {stats['total']}",
+            "// tag::publication-metrics[]",
+            f":exama-hal-total: {stats['total']}",
+            f":exama-hal-journal: {journal}",
+            f":exama-hal-conference: {conference}",
+            f":exama-hal-preprints: {preprints}",
+            f":exama-hal-other: {stats['total'] - journal - conference - preprints}",
+            "// end::publication-metrics[]",
+            ":sectnums!:",
+            "",
+        ])
         # Include statistics in partials too
         lines.extend(_format_statistics_asciidoc(stats))
 
@@ -796,7 +808,7 @@ def main() -> int:
     parser.add_argument(
         "-y",
         "--years",
-        help="Comma-separated years to filter (default: 2023,2024,2025)",
+        help="Comma-separated years to filter (default: from 2023 through the current year)",
     )
     parser.add_argument(
         "-d",

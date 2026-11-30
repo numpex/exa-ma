@@ -1,4 +1,4 @@
-[.grid.grid-2.gap-2]
+[.grid.grid-fit.gap-2]
 ====
 [.text-center]
 ____

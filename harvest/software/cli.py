@@ -428,7 +428,7 @@ def cmd_generate(args: argparse.Namespace) -> int:
 
     config = GeneratorConfig(
         output_dir=Path(args.output),
-        include_eligible_only=not args.all,
+        include_eligible_only=not args.all and (gen_config is None or gen_config.eligible_only),
         generate_index=not args.no_index,
         generate_nav=not args.no_nav,
         work_packages=[args.filter_wp] if args.filter_wp else None,
@@ -442,14 +442,14 @@ def cmd_generate(args: argparse.Namespace) -> int:
 
         packages = (
             frameworks.eligible_packages
-            if not args.all
+            if config.include_eligible_only
             else frameworks.packages
         )
         apps = []
         if applications:
             apps = (
                 applications.eligible_applications
-                if not args.all
+                if config.include_eligible_only
                 else applications.applications
             )
 

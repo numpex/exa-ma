@@ -206,6 +206,10 @@ def test_publication_table_links_multiple_wps_in_one_row():
     content = output_asciidoc(
         [record], partial=True, wp_assignments={"hal-12345": ["WP2", "WP6"]}
     )
+    attributes = content.split("// tag::publication-metrics[]\n")[1].split("// end::publication-metrics[]")[0]
+    assert ":exama-hal-total: 1\n" in attributes
+    assert ":exama-hal-journal: 1\n" in attributes
+    assert ":exama-hal-other: 0\n" in attributes
     assert "|Title |Authors |Type |WPs |Links" in content
     assert "|xref:workpackages/wp2.adoc[WP2], xref:workpackages/wp6.adoc[WP6]" in content
     assert content.count("|*A publication*") == 1

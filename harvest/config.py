@@ -19,6 +19,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
+from datetime import date
 from typing import Any
 
 import yaml
@@ -42,7 +43,7 @@ class PublicationsConfig(BaseModel):
     type: str = "hal"
     query: str = "anrProjectReference_s:ANR-22-EXNU-0002"
     domains: list[str] = Field(default_factory=lambda: ["math", "info", "stat", "phys"])
-    years: list[int] = Field(default_factory=lambda: [2023, 2024, 2025, 2026])
+    years: list[int] = Field(default_factory=lambda: list(range(2023, date.today().year + 1)))
 
 
 class DeliverableItem(BaseModel):
@@ -125,6 +126,7 @@ class NewsEvent(BaseModel):
     id: str
     type: str
     status: str
+    featured: bool = False
     title: str
     date: str
     end_date: str | None = None

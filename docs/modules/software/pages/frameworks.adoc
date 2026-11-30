@@ -10,40 +10,11 @@
 :sectnums!:
 
 [.lead]
-Exa-MA frameworks are production-ready software libraries and tools that serve as building blocks for developing exascale applications. Each framework follows rigorous quality criteria for packaging, testing, documentation, and licensing.
+This catalogue lists the software libraries and tools with a fiche in the 2026 Exa-MA deliverables.
 
-[.section-gray]
---
-[discrete]
-== At a Glance
+include::ROOT:partial$report-metrics.adoc[]
 
-[.grid.grid-2.gap-2]
-====
-____
-icon:cubes[size=2x,role=text-primary] *45 Frameworks*
-
-14 eligible for production use in Exa-MA benchmarks.
-____
-
-____
-icon:box-open[size=2x,role=text-success] *Packaging*
-
-10 in Spack, 7 in Guix-HPC
-____
-
-____
-icon:vial[size=2x,role=text-info] *Testing*
-
-27 with CI/CD, 19 with unit tests
-____
-
-____
-icon:file-contract[size=2x,role=text-warning] *Licensing*
-
-28 with FLOSS licenses
-____
-====
---
+The xref:ROOT:deliverables.adoc[Exa-MA {exama-report-version} collection] contains *{exama-frameworks} framework fiches*. {exama-framework-releases} of these software families had a confirmed public release in 2026.
 
 [.section-white]
 --
@@ -54,10 +25,6 @@ ____
 |===
 | Framework | Description | Bottlenecks | License | CI | WPs
 
-| xref:frameworks/arcane.adoc[*Arcane*]
-| _Exa-MA Framework_
-| xref:ROOT:bottlenecks.adoc#b6[`B6` Data management] xref:ROOT:bottlenecks.adoc#b7[`B7` Exascale algorithms] xref:ROOT:bottlenecks.adoc#b9[`B9` Resilience, robustness and accuracy] xref:ROOT:bottlenecks.adoc#b10[`B10` Scientific productivity] xref:ROOT:bottlenecks.adoc#b11[`B11` Reproducibility and replicability]
-| icon:check[role=text-success]| icon:check[role=text-success]| 1,3,7
 | xref:frameworks/cgal.adoc[*CGAL*]
 | _Exa-MA Framework_
 | xref:ROOT:bottlenecks.adoc#b6[`B6` Data management] xref:ROOT:bottlenecks.adoc#b7[`B7` Exascale algorithms] xref:ROOT:bottlenecks.adoc#b9[`B9` Resilience, robustness and accuracy] xref:ROOT:bottlenecks.adoc#b10[`B10` Scientific productivity] xref:ROOT:bottlenecks.adoc#b11[`B11` Reproducibility and replicability]
@@ -86,10 +53,10 @@ ____
 | HPDDM is an efficient implementation of various domain decomposition methods (DD...
 | xref:ROOT:bottlenecks.adoc#b6[`B6` Data management] xref:ROOT:bottlenecks.adoc#b7[`B7` Exascale algorithms] xref:ROOT:bottlenecks.adoc#b9[`B9` Resilience, robustness and accuracy] xref:ROOT:bottlenecks.adoc#b10[`B10` Scientific productivity] xref:ROOT:bottlenecks.adoc#b11[`B11` Reproducibility and replicability]
 | icon:check[role=text-success]| icon:check[role=text-success]| 3
-| xref:frameworks/mahyco.adoc[*MaHyCo*]
-| _Exa-MA Framework_
-| xref:ROOT:bottlenecks.adoc#b6[`B6` Data management] xref:ROOT:bottlenecks.adoc#b7[`B7` Exascale algorithms] xref:ROOT:bottlenecks.adoc#b9[`B9` Resilience, robustness and accuracy] xref:ROOT:bottlenecks.adoc#b10[`B10` Scientific productivity] xref:ROOT:bottlenecks.adoc#b11[`B11` Reproducibility and replicability]
-| icon:check[role=text-success]| icon:check[role=text-success]| 1,3,5,7
+| xref:frameworks/mmg_parmmg.adoc[*MMG / ParMmg*]
+| Mesh adaptation, including distributed anisotropic remeshing with MPI.
+| xref:ROOT:bottlenecks.adoc#b6[`B6` Data management] xref:ROOT:bottlenecks.adoc#b7[`B7` Exascale algorithms] xref:ROOT:bottlenecks.adoc#b10[`B10` Scientific productivity] xref:ROOT:bottlenecks.adoc#b11[`B11` Reproducibility and replicability]
+| — | icon:check[role=text-success] | 1
 | xref:frameworks/samurai.adoc[*Samurai*]
 | The main goal of samurai is to provide a new data structure based on intervals a...
 | xref:ROOT:bottlenecks.adoc#b6[`B6` Data management] xref:ROOT:bottlenecks.adoc#b7[`B7` Exascale algorithms] xref:ROOT:bottlenecks.adoc#b9[`B9` Resilience, robustness and accuracy] xref:ROOT:bottlenecks.adoc#b10[`B10` Scientific productivity] xref:ROOT:bottlenecks.adoc#b11[`B11` Reproducibility and replicability]
@@ -120,13 +87,12 @@ ____
 
 *WP1*
 
-* xref:frameworks/arcane.adoc[Arcane]
 * xref:frameworks/cgal.adoc[CGAL] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/feelpp.adoc[Feel++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/freefempp.adoc[Freefem++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/funtides.adoc[FUnTiDES]
 * xref:frameworks/hawen.adoc[Hawen] icon:check-circle[role=text-success,title=Benchmarked]
-* xref:frameworks/mahyco.adoc[MaHyCo]
+* xref:frameworks/mmg_parmmg.adoc[MMG / ParMmg]
 * xref:frameworks/samurai.adoc[Samurai] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/scimba.adoc[Scimba]
 
@@ -138,13 +104,11 @@ ____
 
 *WP3*
 
-* xref:frameworks/arcane.adoc[Arcane] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/composyx.adoc[Composyx] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/feelpp.adoc[Feel++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/freefempp.adoc[Freefem++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/hawen.adoc[Hawen] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/hpddm.adoc[HPDDM] icon:check-circle[role=text-success,title=Benchmarked]
-* xref:frameworks/mahyco.adoc[MaHyCo]
 * xref:frameworks/scimba.adoc[Scimba]
 * xref:frameworks/trust_platform.adoc[TRUST Platform] icon:check-circle[role=text-success,title=Benchmarked]
 
@@ -159,7 +123,6 @@ ____
 * xref:frameworks/feelpp.adoc[Feel++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/freefempp.adoc[Freefem++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/hawen.adoc[Hawen]
-* xref:frameworks/mahyco.adoc[MaHyCo]
 * xref:frameworks/uranie.adoc[Uranie] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/zellij.adoc[Zellij] icon:check-circle[role=text-success,title=Benchmarked]
 
@@ -171,12 +134,10 @@ ____
 
 *WP7*
 
-* xref:frameworks/arcane.adoc[Arcane] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/feelpp.adoc[Feel++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/freefempp.adoc[Freefem++] icon:check-circle[role=text-success,title=Benchmarked]
 * xref:frameworks/funtides.adoc[FUnTiDES]
 * xref:frameworks/hawen.adoc[Hawen]
-* xref:frameworks/mahyco.adoc[MaHyCo]
 * xref:frameworks/scimba.adoc[Scimba]
 * xref:frameworks/trust_platform.adoc[TRUST Platform] icon:check-circle[role=text-success,title=Benchmarked]
 
@@ -237,9 +198,10 @@ These frameworks power the following Exa-MA applications:
 * xref:frameworks/composyx.adoc[Composyx]
 ** xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling]
 
-* xref:frameworks/uranie.adoc[Uranie]
-** xref:applications/app-fuel-assembly.adoc[Fuel assembly blow]
-** xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser]
+* xref:frameworks/mmg_parmmg.adoc[MMG / ParMmg]
+** xref:applications/app-freefem-parmmg.adoc[Fichera corner]
+** xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg]
+
 
 --
 

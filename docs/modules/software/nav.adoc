@@ -2,7 +2,6 @@
 ** xref:concepts.adoc[Concepts]
 
 * xref:frameworks.adoc[icon:cubes[] Frameworks]
-** xref:frameworks/arcane.adoc[Arcane]
 ** xref:frameworks/cgal.adoc[CGAL]
 ** xref:frameworks/composyx.adoc[Composyx]
 ** xref:frameworks/feelpp.adoc[Feel++]
@@ -10,7 +9,7 @@
 ** xref:frameworks/funtides.adoc[FUnTiDES]
 ** xref:frameworks/hawen.adoc[Hawen]
 ** xref:frameworks/hpddm.adoc[HPDDM]
-** xref:frameworks/mahyco.adoc[MaHyCo]
+** xref:frameworks/mmg_parmmg.adoc[MMG / ParMmg]
 ** xref:frameworks/samurai.adoc[Samurai]
 ** xref:frameworks/scimba.adoc[Scimba]
 ** xref:frameworks/trust_platform.adoc[TRUST Platform]
@@ -19,6 +18,8 @@
 
 * xref:applications.adoc[icon:rocket[] Applications]
 ** xref:applications/app-feelpp-discr-1.adoc[Discretization]
+** xref:applications/app-feelpp-io.adoc[Parallel I/O at scale]
+** xref:applications/app-feelpp-discr-2.adoc[FDA nozzle benchmark]
 ** xref:applications/app-feelpp-distance.adoc[Distance]
 ** xref:applications/app-feelpp-nlcrb.adoc[Nonlinear Compressive Reduced Basis]
 ** xref:applications/app-feelpp-rb.adoc[Reduced Basis]
@@ -48,6 +49,4 @@
 ** xref:applications/app-parabolic-terminal-constraint.adoc[Exact terminal constraint for parabolic PDEs]
 ** xref:applications/app-composyx-diffusion.adoc[Diffusion, 3D, weak scaling]
 ** xref:applications/app-feelpp-parmmg.adoc[Parallel remeshing with ParMmg]
-** xref:applications/app-fuel-assembly.adoc[Fuel assembly blow]
-** xref:applications/app-buice-eaton.adoc[RANS simulation of the Buice Eaton 2D diffuser]
 ** xref:applications/app-freefem-lowrank.adoc[Low-rank compression]

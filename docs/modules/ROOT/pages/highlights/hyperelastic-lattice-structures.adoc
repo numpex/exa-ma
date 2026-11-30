@@ -16,6 +16,9 @@ Lattice materials are built from many similar cells. Under large deformations, t
 The solver divides the lattice into subdomains and selects a small set of representative cells at each Newton iteration.
 It uses those cells to approximate the local tangent operators throughout the lattice, retaining the fine-scale geometry in the simulation.
 
+.A 108-cell lattice under compression. https://arxiv.org/html/2603.10741v1#S4.F11[Figure 11, Guillet et al.], https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+image::news/2026/lattice-compression-guillet-et-al.png[Simulated deformation of a three-dimensional lattice under compression,role=img-fluid,link=self]
+
 == A 3D compression test
 
 The authors compressed a lattice with 864 cells and 526,737 degrees of freedom by 10%.

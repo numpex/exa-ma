@@ -2,47 +2,60 @@
 :page-tags: info
 :parent-catalogs: exama-home
 :page-illustration: fa-solid fa-chart-line
-:description: Metrics, speedups, scale runs, packaging status, and milestones from the latest board review.
+:description: Exa-MA publications, software, applications, benchmarks and scientific highlights.
 :icons: font
 
 [.lead]
-This dashboard summarizes recent scientific and technical outcomes across Exa-MA. Metrics reflect the latest board presentation (December 2025) and are updated regularly.
+This dashboard summarizes Exa-MA's scientific and technical outputs. Publication counts come from HAL. Software, application and benchmark figures are taken from the xref:deliverables.adoc[2026 deliverables].
 
 [.section-gray]
 --
 [discrete]
 == Project Metrics
 
-[.grid.grid-2.gap-2]
+include::partial$publications-hal.adoc[tag=publication-metrics]
+include::partial$report-metrics.adoc[]
+
+[.grid.grid-fit.gap-2]
 ====
 [.text-center]
 ____
-icon:file-alt[size=3x,role=text-primary] *xref:publications-hal.adoc[46]*
+icon:file-alt[size=3x,role=text-primary] *xref:publications-hal.adoc[{exama-hal-total}]*
 
-Publications
+Publications since 2023
+
+{exama-hal-journal} journal articles, {exama-hal-conference} conference papers, {exama-hal-preprints} preprints or unpublished manuscripts, and {exama-hal-other} other outputs.
 ____
 
 [.text-center]
 ____
-icon:cube[size=3x,role=text-success] *xref:software:index.adoc[16]*
+icon:cube[size=3x,role=text-success] *xref:software:frameworks.adoc[{exama-frameworks}]*
 
-Software Packages
+Frameworks with fiches
+
+{exama-framework-releases} had a confirmed public release in 2026.
 ____
 
 [.text-center]
 ____
-icon:network-wired[size=3x,role=text-info] *xref:software:index.adoc[18]*
+icon:rocket[size=3x,role=text-info] *xref:software:applications.adoc[{exama-applications}]*
 
-Frameworks Impacted
+Application entries
+
+{exama-applications-measured} report their own measurements, {exama-applications-pending} have results still to report, and {exama-applications-grouped} groups existing cases.
 ____
 
 [.text-center]
 ____
-icon:users[size=3x,role=text-warning] *xref:team-recruited.adoc[55]*
+icon:chart-line[size=3x,role=text-warning] *xref:software:applications.adoc#benchmark-registry[{exama-benchmarks}]*
 
-Funded Person-Years
+Registered benchmarks
+
+{exama-benchmarks-measured} have reported results, including earlier and preliminary measurements. {exama-benchmarks-pending} are planned, in progress or awaiting results.
 ____
 ====
+
+The activity report also records xref:team-recruited.adoc[{exama-appointments} appointments] wholly or partly funded by Exa-MA through {exama-staffing-date}.
 --
 
 [[highlights-2026]]

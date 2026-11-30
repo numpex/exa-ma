@@ -55,7 +55,7 @@ def generate_highlight_cards(highlights: list[dict[str, Any]]) -> list[str]:
     if not highlights:
         return ["_No highlights listed._"]
 
-    lines = ["[.grid.grid-2.gap-2]", "===="]
+    lines = ["[.grid.grid-fit.gap-2]", "===="]
     for item in highlights:
         icon = item.get("icon", "star")
         role = item.get("role", "text-primary")

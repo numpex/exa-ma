@@ -24,6 +24,7 @@ def test_generate_highlight_cards_links_to_detail_page():
 
     content = "\n".join(generate_highlight_cards(highlights))
 
+    assert content.startswith("[.grid.grid-fit.gap-2]\n====")
     assert "xref:highlights/hpddm-petsc-3-25.adoc[HPDDM in PETSc 3.25]" in content
     assert "Robust preconditioners" in content
 

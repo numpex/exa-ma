@@ -136,7 +136,7 @@ def event_detail_link(event: dict, page_label: str, url_label: str) -> str:
 
 
 def generate_home_cards(events: list[dict], limit: int = 4) -> list[str]:
-    """Generate compact cards for the homepage from upcoming and recent events."""
+    """Select homepage cards and present them by date, newest first."""
     upcoming = sorted(
         [e for e in events if e.get("status") == "upcoming"],
         key=lambda x: x.get("date", ""),
@@ -146,14 +146,13 @@ def generate_home_cards(events: list[dict], limit: int = 4) -> list[str]:
         key=lambda x: x.get("date", ""),
         reverse=True,
     )
-    selected = upcoming[:limit]
-    if len(selected) < limit:
-        selected.extend(recent[: limit - len(selected)])
+    selected = sorted(upcoming + recent, key=lambda event: not event.get("featured", False))[:limit]
+    selected.sort(key=lambda event: event.get("date", ""), reverse=True)
 
     if not selected:
         return ["_No news or events listed._"]
 
-    lines = ["[.grid.grid-2.gap-2]", "===="]
+    lines = ["[.grid.grid-fit.gap-2]", "===="]
     for event in selected:
         icon = event.get("icon", TYPE_ICONS.get(event.get("type", ""), "calendar"))
         role = TYPE_ROLES.get(event.get("type", ""), "text-primary")
@@ -163,6 +162,8 @@ def generate_home_cards(events: list[dict], limit: int = 4) -> list[str]:
         location = event.get("location", "")
         description = truncate_text(event.get("summary") or event.get("description", ""))
         date_line = f"*{date_str}*"
+        if event.get("status") == "upcoming":
+            date_line = f"Upcoming · {date_line}"
         if location:
             date_line = f"{date_line} | {location}"
 
@@ -188,9 +189,14 @@ def generate_upcoming_cards(events: list[dict]) -> list[str]:
     if not upcoming:
         return ["_No upcoming events scheduled._"]
 
+    return generate_event_cards(upcoming, "View full agenda and details →", "Event details and registration →")
+
+
+def generate_event_cards(events: list[dict], page_label: str, url_label: str) -> list[str]:
+    """Render a group of events as bordered cards."""
     lines = ["[.grid.grid-2.gap-2.items-start]", "--"]
 
-    for event in upcoming:
+    for event in events:
         icon = event.get("icon", TYPE_ICONS.get(event.get("type", ""), "calendar"))
         role = TYPE_ROLES.get(event.get("type", ""), "text-primary")
         title = event.get("title", "Untitled Event")
@@ -201,8 +207,8 @@ def generate_upcoming_cards(events: list[dict]) -> list[str]:
         custom_link_text = event.get("link_text")
         link = event_detail_link(
             event,
-            custom_link_text or "View full agenda and details →",
-            custom_link_text or "Event details and registration →",
+            custom_link_text or page_label,
+            custom_link_text or url_label,
         )
 
         lines.append("[.card]")
@@ -265,10 +271,20 @@ def generate_event_table(events: list[dict], table_class: str = "") -> list[str]
     return lines
 
 
-def generate_recent_table(events: list[dict]) -> list[str]:
-    """Generate table layout for recent events."""
+def generate_recent_events(events: list[dict]) -> list[str]:
+    """Show the latest announcements as cards above the recent events table."""
     recent = [e for e in events if e.get("status") == "recent"]
-    return generate_event_table(recent)
+    announcements = [e for e in recent if e.get("type") == "announcement" and e.get("date")]
+    if not announcements:
+        return generate_event_table(recent)
+
+    latest_date = max(event["date"] for event in announcements)
+    latest = [event for event in announcements if event["date"] == latest_date]
+    cards = generate_event_cards(latest, "Read the announcement →", "Read the announcement →")
+    remaining = [event for event in recent if event not in latest]
+    if remaining:
+        cards.extend(["", *generate_event_table(remaining)])
+    return cards
 
 
 def get_event_year(event: dict) -> int | None:
@@ -347,7 +363,7 @@ def output_partials(config: dict, output_dir: Path) -> dict[str, str]:
         f"// Events: {len([e for e in events if e.get('status') == 'recent'])} recent",
         "",
     ]
-    recent_lines.extend(generate_recent_table(events))
+    recent_lines.extend(generate_recent_events(events))
 
     recent_content = "\n".join(recent_lines)
     recent_path = output_dir / "news-recent.adoc"
