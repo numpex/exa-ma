@@ -32,6 +32,40 @@
     background-color: #28a745;
     color: white;
 }
+
+.deliverable-download-icon {
+    position: relative;
+    display: inline-flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    width: 1.5rem;
+    height: 1.35rem;
+    vertical-align: middle;
+    color: #c52222;
+    font-size: 0.625rem;
+    font-weight: 800;
+    line-height: 1;
+}
+.deliverable-download-icon-zip {
+    color: #225ea8;
+}
+.deliverable-download-icon::before,
+.deliverable-download-icon::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1.05rem;
+    height: 100%;
+    background: currentColor;
+    content: "";
+}
+.deliverable-download-icon::before {
+    border-radius: 2px;
+    clip-path: polygon(0 0, 64% 0, 64% 28%, 100% 28%, 100% 49%, 28% 49%, 28% 100%, 0 100%);
+}
+.deliverable-download-icon::after {
+    clip-path: polygon(71% 0, 100% 22%, 71% 22%);
+}
 </style>
 <link rel="icon" href="./_/img/favicon.ico" type="image/x-icon">
 <script>!function(l,p){if(l.protocol!==p&&l.host=="docs.antora.org"){l.protocol=p}else if(/\.gitlab\.io$/.test(l.host)){l.replace(p+"//docs.antora.org"+l.pathname.substr(l.pathname.indexOf("/",1))+l.search+l.hash)}}(location,"https:")</script>
