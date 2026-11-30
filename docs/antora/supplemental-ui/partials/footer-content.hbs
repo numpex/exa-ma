@@ -12,3 +12,6 @@
         </div>
     </div>
 </footer>
+{{#if site.keys.ga4MeasurementId}}
+<script defer src="{{{uiRootPath}}}/js/audience.js" data-measurement-id="{{site.keys.ga4MeasurementId}}"></script>
+{{/if}}

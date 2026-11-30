@@ -75,6 +75,13 @@ This constitutes a transfer to the United States under GitHub's data processing 
 |IP addresses, access logs
 |===
 
+[#website-analytics]
+== Audience Measurement
+
+We use Google Analytics 4 to measure page views, clicks on links to Exa-MA deliverables, and audience by country. Google estimates the country from the IP address used to connect to its service. Google receives measurement events and technical information associated with the request. We use BigQuery to calculate aggregate statistics for the project.
+
+The site configures the tag with analytics and advertising storage disabled. It sends measurement events without setting analytics cookies or assigning a persistent visitor identifier. It skips measurement when your browser sends Global Privacy Control or Do Not Track.
+
 == Your Rights
 
 Under GDPR, you have the right to:
