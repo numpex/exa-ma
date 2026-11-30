@@ -2,6 +2,8 @@ site:
   title: Exa-MA -- Methods and Algorithms for Exascale Computing
   url: https://numpex.github.io/exa-ma/
   start_page: ROOT::index.adoc
+  keys:
+    ga4_measurement_id: 'G-KREVCEGJ4F'
 content:
   sources:
   - url: .
