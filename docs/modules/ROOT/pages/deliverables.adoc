@@ -4,6 +4,9 @@
 :page-illustration: fa-solid fa-file-lines
 :description: Key deliverables, reports, and publication links for Exa-MA.
 :icons: font
+:deliverables-pdf-icon: pass:[<span class="deliverable-download-icon" title="PDF">PDF</span>]
+:deliverables-zip-icon: pass:[<span class="deliverable-download-icon deliverable-download-icon-zip" title="ZIP">ZIP</span>]
+:deliverables-v3-files: _attachments/deliverables/v3.0.0
 
 [.lead]
 Exa-MA delivers a wide range of outputs, from software toolboxes and demonstrators to high-impact publications.
@@ -13,17 +16,127 @@ Exa-MA delivers a wide range of outputs, from software toolboxes and demonstrato
 [discrete]
 == Deliverable Reports
 
-Official project deliverables are versioned and published on GitHub with PDF downloads. icon:star[role=text-warning] marks the latest release, icon:bookmark[role=text-info] marks versions submitted to ANR.
+Exa-MA reports and PDF collections are available by version.
 --
 
 [.section-white]
 --
+[#deliverables-v3]
 [discrete]
-=== D7.1: Research, Software Development & Benchmarking
+=== 2026 deliverables, v3.0.0
 
-_Mega-deliverable consolidating Dx.1 reports from WP1 to WP7_
+Version 3.0.0 brings together all Exa-MA project deliverables for 2026. The collection covers project activity, scientific contributions, software, benchmarking, co-design and training. The introduction shows where each contractual deliverable is covered.
 
-*Work Packages*: WP1, WP2, WP3, WP4, WP5, WP6, WP7
+[.striped,cols="3,1",options="header"]
+|===
+|Report |Download
+
+|Complete Exa-MA deliverables
+|link:{deliverables-v3-files}/exa-ma-deliverables.pdf[{deliverables-pdf-icon}]
+
+|D0.2 — Project management and activity report
+|link:{deliverables-v3-files}/exa-ma-d02.pdf[{deliverables-pdf-icon}]
+
+|Application demonstrators and co-design with Exa-DI
+|link:{deliverables-v3-files}/exa-ma-exadi-demonstrators.pdf[{deliverables-pdf-icon}]
+|===
+
+[#deliverables-v3-work-packages]
+[discrete]
+==== Work package contributions
+
+[.striped,cols="3,1",options="header"]
+|===
+|Work package |Download
+
+|WP1 — Discretisation
+|link:{deliverables-v3-files}/exa-ma-wp1.pdf[{deliverables-pdf-icon}]
+
+|WP2 — Model order reduction, surrogates and scientific machine learning
+|link:{deliverables-v3-files}/exa-ma-wp2.pdf[{deliverables-pdf-icon}]
+
+|WP3 — Solvers
+|link:{deliverables-v3-files}/exa-ma-wp3.pdf[{deliverables-pdf-icon}]
+
+|WP4 — Data assimilation and inverse problems
+|link:{deliverables-v3-files}/exa-ma-wp4.pdf[{deliverables-pdf-icon}]
+
+|WP5 — Optimisation
+|link:{deliverables-v3-files}/exa-ma-wp5.pdf[{deliverables-pdf-icon}]
+
+|WP6 — Uncertainty quantification
+|link:{deliverables-v3-files}/exa-ma-wp6.pdf[{deliverables-pdf-icon}]
+
+|WP7 — Showroom, benchmarking, co-design and training
+|link:{deliverables-v3-files}/exa-ma-wp7.pdf[{deliverables-pdf-icon}]
+
+|All work package reports and the companion report
+|link:{deliverables-v3-files}/exa-ma-workpackages-v3.0.0.zip[{deliverables-zip-icon}]
+|===
+
+[#deliverables-v3-frameworks]
+[discrete]
+==== Software framework fiches
+
+[.striped,cols="3,1",options="header"]
+|===
+|Framework |Download
+
+|CGAL
+|link:{deliverables-v3-files}/exa-ma-framework-cgal.pdf[{deliverables-pdf-icon}]
+
+|Composyx
+|link:{deliverables-v3-files}/exa-ma-framework-composyx.pdf[{deliverables-pdf-icon}]
+
+|Feel++
+|link:{deliverables-v3-files}/exa-ma-framework-feelpp.pdf[{deliverables-pdf-icon}]
+
+|FreeFEM++
+|link:{deliverables-v3-files}/exa-ma-framework-freefempp.pdf[{deliverables-pdf-icon}]
+
+|FUnTiDES
+|link:{deliverables-v3-files}/exa-ma-framework-funtides.pdf[{deliverables-pdf-icon}]
+
+|Hawen
+|link:{deliverables-v3-files}/exa-ma-framework-hawen.pdf[{deliverables-pdf-icon}]
+
+|HPDDM
+|link:{deliverables-v3-files}/exa-ma-framework-hpddm.pdf[{deliverables-pdf-icon}]
+
+|MMG / ParMmg
+|link:{deliverables-v3-files}/exa-ma-framework-mmg-parmmg.pdf[{deliverables-pdf-icon}]
+
+|Samurai
+|link:{deliverables-v3-files}/exa-ma-framework-samurai.pdf[{deliverables-pdf-icon}]
+
+|Scimba
+|link:{deliverables-v3-files}/exa-ma-framework-scimba.pdf[{deliverables-pdf-icon}]
+
+|TRUST Platform
+|link:{deliverables-v3-files}/exa-ma-framework-trust-platform.pdf[{deliverables-pdf-icon}]
+
+|Uranie
+|link:{deliverables-v3-files}/exa-ma-framework-uranie.pdf[{deliverables-pdf-icon}]
+
+|Exa-Zellij
+|link:{deliverables-v3-files}/exa-ma-framework-zellij.pdf[{deliverables-pdf-icon}]
+
+|All framework fiches and the companion report
+|link:{deliverables-v3-files}/exa-ma-frameworks-v3.0.0.zip[{deliverables-zip-icon}]
+|===
+--
+
+[.section-gray]
+--
+[#deliverables-release-history]
+[discrete]
+=== Release history and sources
+
+Project releases and sources are archived on GitHub. icon:star[role=text-warning] marks the latest release and icon:bookmark[role=text-info] marks versions submitted to ANR.
+
+[#_d7_1_research_software_development_benchmarking]
+[discrete]
+==== Exa-MA deliverables
 
 *Repository*: https://github.com/numpex/exa-ma-d7.1[icon:code-branch[] numpex/exa-ma-d7.1]
 
@@ -85,5 +198,5 @@ Benchmarking Reports::
   Comprehensive performance assessments of exascale software stacks, including a benchmarking framework developed under WP7.
 
 Demonstrators::
-  Mini-apps and proxy-apps that validate our methodologies at scale.
+  Integrated applications that bring multiple work package contributions together. Mini-apps, extended mini-apps and proxy-apps test selected methods or workflows at scale.
 --

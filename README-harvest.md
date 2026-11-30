@@ -54,6 +54,14 @@ exa-ma-harvest-releases --latest-only
 exa-ma-harvest-releases -c custom-deliverables.yaml
 ```
 
+The site build publishes the 2026 report collection under
+`/_attachments/deliverables/v3.0.0/` using the assets of the public, stable
+`v3.0.0` release of `numpex/exa-ma-d7.1`. Publish the complete report release
+before deploying the website update. The staging step copies the PDFs and ZIP
+bundles into the built site and expands the framework fiches into individual
+downloads. The companion report shares a directory with the standalone PDFs
+so their cross-document links can still resolve.
+
 ### Run All Harvesting
 
 ```bash
