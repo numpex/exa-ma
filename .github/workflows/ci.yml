@@ -57,6 +57,18 @@ jobs:
         # Clear UI cache to ensure latest UI bundle is used
         rm -rf cache/ui
         npm run antora
+    - name: Stage the v3.0.0 PDF collection
+      shell: bash
+      run: |
+        test -s public/deliverables.html
+        release_assets="$(mktemp -d)"
+        release_url="https://github.com/numpex/exa-ma-d7.1/releases/download/v3.0.0"
+        for asset in exa-ma-deliverables.pdf exa-ma-d02.pdf exa-ma-exadi-demonstrators.pdf \
+          exa-ma-wp{1..7}.pdf exa-ma-workpackages-v3.0.0.zip exa-ma-frameworks-v3.0.0.zip; do
+          curl --fail --silent --show-error --location --retry 3 \
+            --output "$release_assets/$asset" "$release_url/$asset"
+        done
+        python harvest/stage_deliverables.py "$release_assets" public
     - name: Deploy
       if: github.ref == 'refs/heads/main'
       uses: JamesIves/github-pages-deploy-action@v4
