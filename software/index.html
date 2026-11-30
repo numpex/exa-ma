@@ -267,13 +267,10 @@ MathJax.Hub.Config({
     <a class="nav-link" href="../results.html"><span class="icon"><i class="fa fa-trophy"></i></span> Results and Impact</a>
   </li>
   <li class="nav-item" data-depth="1">
-    <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="../deliverables.html"><span class="icon"><i class="fa fa-book"></i></span> Deliverables and Publications</a>
-<ul class="nav-list">
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="../publications-hal.html"><span class="icon"><i class="fa fa-file-alt"></i></span> Publications (HAL)</a>
+    <a class="nav-link" href="../deliverables.html"><span class="icon"><i class="fa fa-book"></i></span> Deliverables</a>
   </li>
-</ul>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../publications-hal.html"><span class="icon"><i class="fa fa-file-alt"></i></span> Publications</a>
   </li>
   <li class="nav-item" data-depth="1">
     <a class="nav-link" href="../training.html"><span class="icon"><i class="fa fa-graduation-cap"></i></span> Training</a>
@@ -308,9 +305,6 @@ MathJax.Hub.Config({
     <a class="nav-link" href="frameworks.html"><span class="icon"><i class="fa fa-cubes"></i></span> Frameworks</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="frameworks/arcane.html">Arcane</a>
-  </li>
-  <li class="nav-item" data-depth="2">
     <a class="nav-link" href="frameworks/cgal.html">CGAL</a>
   </li>
   <li class="nav-item" data-depth="2">
@@ -332,7 +326,7 @@ MathJax.Hub.Config({
     <a class="nav-link" href="frameworks/hpddm.html">HPDDM</a>
   </li>
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="frameworks/mahyco.html">MaHyCo</a>
+    <a class="nav-link" href="frameworks/mmg_parmmg.html">MMG / ParMmg</a>
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="frameworks/samurai.html">Samurai</a>
@@ -357,6 +351,12 @@ MathJax.Hub.Config({
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="applications/app-feelpp-discr-1.html">Discretization</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="applications/app-feelpp-io.html">Parallel I/O at scale</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="applications/app-feelpp-discr-2.html">FDA nozzle benchmark</a>
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="applications/app-feelpp-distance.html">Distance</a>
@@ -444,12 +444,6 @@ MathJax.Hub.Config({
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="applications/app-feelpp-parmmg.html">Parallel remeshing with ParMmg</a>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="applications/app-fuel-assembly.html">Fuel assembly blow</a>
-  </li>
-  <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="applications/app-buice-eaton.html">RANS simulation of the Buice Eaton 2D diffuser</a>
   </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="applications/app-freefem-lowrank.html">Low-rank compression</a>
@@ -863,16 +857,6 @@ MathJax.Hub.Config({
                       <h2 class="cards-group-title">Software Stack</h2>
                     
                       <div class="softwares">
-                            <div class="software"><a class="page-card " href="frameworks/arcane.html">
-  <div class="page-card-illustration">
-        <i class="fa-solid fa-cube"></i>
-  </div>
-  <div class="page-card-body">
-    <h4>Arcane</h4>
-    <p class="page-card-description">Arcane - Exa-MA Framework...</p>
-  </div>
-</a>
-</div>
                             <div class="software"><a class="page-card " href="frameworks/cgal.html">
   <div class="page-card-illustration">
         <i class="fa-solid fa-cube"></i>
@@ -890,16 +874,6 @@ MathJax.Hub.Config({
   <div class="page-card-body">
     <h4>Composyx</h4>
     <p class="page-card-description">Composyx - Exa-MA Framework...</p>
-  </div>
-</a>
-</div>
-                            <div class="software"><a class="page-card " href="frameworks/fabulous.html">
-  <div class="page-card-illustration">
-        <i class="fa-solid fa-vector-square"></i>
-  </div>
-  <div class="page-card-body">
-    <h4>Fabulous Package</h4>
-    <p class="page-card-description">Fast Accurate Block Linear krylOv Solver.</p>
   </div>
 </a>
 </div>
@@ -953,53 +927,13 @@ MathJax.Hub.Config({
   </div>
 </a>
 </div>
-                            <div class="software"><a class="page-card " href="frameworks/mahyco.html">
+                            <div class="software"><a class="page-card " href="frameworks/mmg_parmmg.html">
   <div class="page-card-illustration">
         <i class="fa-solid fa-cube"></i>
   </div>
   <div class="page-card-body">
-    <h4>MaHyCo</h4>
-    <p class="page-card-description">MaHyCo - Exa-MA Framework...</p>
-  </div>
-</a>
-</div>
-                            <div class="software"><a class="page-card " href="frameworks/mumps.html">
-  <div class="page-card-illustration">
-        <i class="fa-solid fa-calculator"></i>
-  </div>
-  <div class="page-card-body">
-    <h4>MUMPS Package</h4>
-    <p class="page-card-description">Multifrontal Massively Parallel Sparse direct solver.</p>
-  </div>
-</a>
-</div>
-                            <div class="software"><a class="page-card " href="frameworks/pastix.html">
-  <div class="page-card-illustration">
-        <i class="fa-solid fa-th"></i>
-  </div>
-  <div class="page-card-body">
-    <h4>PaStiX Package</h4>
-    <p class="page-card-description">Parallel Sparse matriX package for direct solving.</p>
-  </div>
-</a>
-</div>
-                            <div class="software"><a class="page-card " href="frameworks/petsc.html">
-  <div class="page-card-illustration">
-        <i class="fa-solid fa-server"></i>
-  </div>
-  <div class="page-card-body">
-    <h4>PETSc Package</h4>
-    <p class="page-card-description">Portable Extensible Toolkit for Scientific Computation.</p>
-  </div>
-</a>
-</div>
-                            <div class="software"><a class="page-card " href="frameworks/qr_mumps.html">
-  <div class="page-card-illustration">
-        <i class="fa-solid fa-table"></i>
-  </div>
-  <div class="page-card-body">
-    <h4>qr_mumps Package</h4>
-    <p class="page-card-description">Multifrontal QR factorization for sparse matrices.</p>
+    <h4>MMG / ParMmg</h4>
+    <p class="page-card-description">Mesh adaptation and distributed anisotropic remeshing with MPI.</p>
   </div>
 </a>
 </div>
@@ -1073,7 +1007,7 @@ MathJax.Hub.Config({
         </div>
     </div>
 </footer>
-<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
+<script id="site-script" src="../_/js/site.js" data-site-url="https://numpex.github.io/exa-ma" data-ui-root-path="../_"></script>
 
 
 <!-- Font Awesome JS removed to use webfont icons only -->
