@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>MMG / ParMmg :: Exa-MA -- Methods and Algorithms for Exascale Computing</title>
+    <title>MMG/ParMMG :: Exa-MA -- Methods and Algorithms for Exascale Computing</title>
     <link rel="canonical" href="https://numpex.github.io/exa-ma/software/frameworks/mmg_parmmg.html">
-    <meta name="description" content="Mesh adaptation and distributed anisotropic remeshing with MPI.">
+    <meta name="description" content="MMG/ParMMG - Exa-MA Framework...">
     <meta name="generator" content="Antora 3.1.14">
 <link rel="stylesheet" href="../../_/css/site.css">
 
@@ -501,30 +501,260 @@ MathJax.Hub.Config({
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">MMG / ParMmg</h1>
+<h1 class="page">MMG/ParMMG</h1>
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph lead">
-<p>MMG adapts unstructured meshes. ParMmg extends 3D mesh adaptation to distributed-memory systems using MPI.</p>
+<p>MMG/ParMMG is a framework used in the Exa-MA project.</p>
+</div>
+<div class="openblock section-gray">
+<div class="content">
+<h2 id="_overview" class="discrete">Overview</h2>
+<div class="exampleblock grid grid-2 gap-2">
+<div class="content">
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-primary"><i class="fa fa-code-branch fa-2x"></i></span> <strong>Repository</strong></p>
+</div>
+<div class="paragraph">
+<p><em>Not yet available</em></p>
+</div>
+</blockquote>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-success"><i class="fa fa-file-contract fa-2x"></i></span> <strong>License</strong></p>
+</div>
+<div class="paragraph">
+<p><em>Not specified</em></p>
+</div>
+</blockquote>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-info"><i class="fa fa-book fa-2x"></i></span> <strong>Documentation</strong></p>
+</div>
+<div class="paragraph">
+<p><em>Not yet available</em></p>
+</div>
+</blockquote>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-warning"><i class="fa fa-comments fa-2x"></i></span> <strong>Discussion</strong></p>
+</div>
+<div class="paragraph">
+<p><em>Not yet available</em></p>
+</div>
+</blockquote>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_applications"><a class="anchor" href="#_applications"></a>1. Applications</h2>
+<h2 id="_exascale_bottlenecks_addressed"><a class="anchor" href="#_exascale_bottlenecks_addressed"></a>1. Exascale Bottlenecks Addressed</h2>
 <div class="sectionbody">
-<div class="ulist">
-<ul>
+<div class="paragraph">
+<p><code>B6</code> Data management <code>B7</code> Exascale algorithms <code>B9</code> Resilience, robustness and accuracy <code>B10</code> Scientific productivity <code>B11</code> Reproducibility and replicability</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_criteria_evaluation"><a class="anchor" href="#_criteria_evaluation"></a>2. Criteria Evaluation</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_packaging"><a class="anchor" href="#_packaging"></a>2.1. Packaging</h3>
+<div class="paragraph">
+<p>Software should be packaged (preferably using Spack or Guix package formats) and published in public repositories.</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
 <li>
-<p><a href="../applications/app-freefem-parmmg.html" class="xref page">Fichera corner with FreeFEM++</a></p>
+<p><i class="fa fa-check-square-o"></i> Packages exist</p>
 </li>
 <li>
-<p><a href="../applications/app-feelpp-parmmg.html" class="xref page">Parallel remeshing with Feel++</a></p>
+<p><i class="fa fa-check-square-o"></i> Available in Spack</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Available in Guix-HPC</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Docker image available</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Apptainer/Singularity available</p>
 </li>
 </ul>
 </div>
-<div class="paragraph">
-<p>The <a href="../../deliverables.html" class="xref page">2026 deliverables</a> include the MMG / ParMmg fiche and describe the two remeshing cases.</p>
 </div>
+<div class="sect2">
+<h3 id="_testing_cicd"><a class="anchor" href="#_testing_cicd"></a>2.2. Testing &amp; CI/CD</h3>
+<div class="paragraph">
+<p>Software should include validation tests triggered through automated mechanisms.</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> Unit tests exist</p>
+</li>
+<li>
+<p><i class="fa fa-check-square-o"></i> Continuous Integration configured</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> CI runs on each release</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Benchmarking tests exist</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_repository_contributions"><a class="anchor" href="#_repository_contributions"></a>2.3. Repository &amp; Contributions</h3>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> Public source repository available</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Supports contributions via pull requests</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_license"><a class="anchor" href="#_license"></a>2.4. License</h3>
+<div class="paragraph">
+<p>Sources should be published under a clearly-identified free software license.</p>
+</div>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> License clearly stated</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> FLOSS license (FSF/OSI conformant)</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> SPDX identifiers used</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> REUSE compliant</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_documentation"><a class="anchor" href="#_documentation"></a>2.5. Documentation</h3>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> Documentation exists</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Easily browsable online</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_api_compatibility"><a class="anchor" href="#_api_compatibility"></a>2.6. API Compatibility</h3>
+<div class="ulist checklist">
+<ul class="checklist">
+<li>
+<p><i class="fa fa-square-o"></i> API changes documented</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Semantic versioning used</p>
+</li>
+<li>
+<p><i class="fa fa-square-o"></i> Release policy defined</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_work_packages"><a class="anchor" href="#_work_packages"></a>3. Work Packages</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This framework is involved in the following work packages:</p>
+</div>
+<div class="sect2">
+<h3 id="_wp1"><a class="anchor" href="#_wp1"></a>3.1. WP1</h3>
+<div class="paragraph">
+<p>Topics: unstructured mesh, mesh adaptation</p>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_technical_details"><a class="anchor" href="#_technical_details"></a>4. Technical Details</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><strong>Languages:</strong> C, Fortran</p>
+</div>
+<div class="paragraph">
+<p><strong>Parallelism:</strong> MPI</p>
+</div>
+<div class="paragraph">
+<p><strong>Data Formats:</strong> in-house format</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_partners"><a class="anchor" href="#_partners"></a>5. Partners</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><strong>Lead Partner:</strong> Inria BXSO,
+U Grenoble Alpes,
+Sorbonne U</p>
+</div>
+<div class="paragraph">
+<p><strong>Consortium:</strong> Inria</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_used_by_applications"><a class="anchor" href="#_used_by_applications"></a>6. Used by Applications</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The following Exa-MA applications use MMG/ParMMG:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 40%;">
+<col style="width: 40%;">
+<col style="width: 20%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Application</th>
+<th class="tableblock halign-left valign-top">Type</th>
+<th class="tableblock halign-left valign-top">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="../applications/app-freefem-parmmg.html" class="xref page">Fichera corner</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Extended Mini App</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Benchmark Ready</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="../applications/app-feelpp-parmmg.html" class="xref page">Parallel remeshing with ParMmg</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mini App</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Planned</p></td>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </article>
@@ -545,6 +775,7 @@ MathJax.Hub.Config({
         </div>
     </div>
 </footer>
+<script defer src="../../_/js/audience.js" data-measurement-id="G-KREVCEGJ4F"></script>
 <script id="site-script" src="../../_/js/site.js" data-site-url="https://numpex.github.io/exa-ma" data-ui-root-path="../../_"></script>
 
 

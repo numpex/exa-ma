@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Parallel I/O at scale :: Exa-MA -- Methods and Algorithms for Exascale Computing</title>
+    <title>Test I/O at large scale :: Exa-MA -- Methods and Algorithms for Exascale Computing</title>
     <link rel="canonical" href="https://numpex.github.io/exa-ma/software/applications/app-feelpp-io.html">
-    <meta name="description" content="Feel++ mini-app for parallel visualization output and checkpoint I/O.">
+    <meta name="description" content="Test I/O at large scale - Exa-MA Application...">
     <meta name="generator" content="Antora 3.1.14">
 <link rel="stylesheet" href="../../_/css/site.css">
 
@@ -501,25 +501,151 @@ MathJax.Hub.Config({
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Parallel I/O at scale</h1>
+<h1 class="page">Test I/O at large scale</h1>
+<div id="preamble">
+<div class="sectionbody">
 <div class="paragraph lead">
-<p>This mini-app measures parallel visualization output and exact checkpoint I/O. It times field preparation, geometry output, and field packing and writing separately.</p>
+<p>Test I/O at large scale is an application developed as part of the Exa-MA project.</p>
+</div>
+<div class="openblock section-gray">
+<div class="content">
+<h2 id="_quick_facts" class="discrete">Quick Facts</h2>
+<div class="exampleblock grid grid-2 gap-2">
+<div class="content">
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-primary"><i class="fa fa-tag fa-2x"></i></span> <strong>Type</strong></p>
 </div>
 <div class="paragraph">
-<p>The 2026 campaign measured EnSight Gold output and native HDF5 saves and reloads on Gaya and Discoverer. The fiche reports operation timings and strong- and weak-scaling results for prepartitioned tetrahedral meshes.</p>
+<p>Mini App</p>
 </div>
+</blockquote>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-success"><i class="fa fa-check-circle fa-2x"></i></span> <strong>Status</strong></p>
+</div>
+<div class="paragraph">
+<p>Benchmark Ready</p>
+</div>
+</blockquote>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-info"><i class="fa fa-layer-group fa-2x"></i></span> <strong>Work Packages</strong></p>
+</div>
+<div class="paragraph">
+<p>WP1</p>
+</div>
+</blockquote>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p><span class="icon text-purple"><i class="fa fa-boxes-stacked fa-2x"></i></span> <strong>Frameworks</strong></p>
+</div>
+<div class="paragraph">
+<p>Feel++, PETSc</p>
+</div>
+</blockquote>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p><span class="icon text-success"><i class="fa fa-check-circle"></i></span> This application is <strong>benchmark-ready</strong> and can be used for performance evaluation.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_overview"><a class="anchor" href="#_overview"></a>1. Overview</h2>
+<div class="sectionbody">
+
+</div>
+</div>
+<div class="sect1">
+<h2 id="_technical_stack"><a class="anchor" href="#_technical_stack"></a>2. Technical Stack</h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="_frameworks_used"><a class="anchor" href="#_frameworks_used"></a>2.1. Frameworks Used</h3>
 <div class="ulist">
 <ul>
 <li>
-<p><a href="../frameworks/feelpp.html" class="xref page">Feel++</a></p>
+<p><strong>Feel++</strong></p>
 </li>
 <li>
-<p><a href="../applications.html#benchmark-registry" class="xref page">Benchmark registry</a></p>
-</li>
-<li>
-<p><a href="https://github.com/numpex/exa-ma-d7.1/blob/v3.0.0/chapters/applications/specs/app-feelpp-io.tex">Fiche in the v3.0.0 report</a></p>
+<p><strong>PETSc</strong></p>
 </li>
 </ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_parallel_frameworks"><a class="anchor" href="#_parallel_frameworks"></a>2.2. Parallel Frameworks</h3>
+<div class="ulist">
+<ul>
+<li>
+<p>MPI</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_timeline"><a class="anchor" href="#_timeline"></a>3. Timeline</h2>
+<div class="sectionbody">
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 33.3333%;">
+<col style="width: 66.6667%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Milestone</th>
+<th class="tableblock halign-left valign-top">Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Specification Due</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2025-06-15</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Prototype Due</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">N/A</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_team"><a class="anchor" href="#_team"></a>4. Team</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><strong>Partners:</strong> Unistra</p>
+</div>
+<div class="paragraph">
+<p><strong>Responsible:</strong> V. Chabannes; C. Prud&#8217;homme</p>
+</div>
+<div class="paragraph">
+<p><strong>WP7 Engineer:</strong> Javier Cladellas (UNISTRA)</p>
+</div>
+</div>
 </div>
 </article>
   </div>
@@ -539,6 +665,7 @@ MathJax.Hub.Config({
         </div>
     </div>
 </footer>
+<script defer src="../../_/js/audience.js" data-measurement-id="G-KREVCEGJ4F"></script>
 <script id="site-script" src="../../_/js/site.js" data-site-url="https://numpex.github.io/exa-ma" data-ui-root-path="../../_"></script>
 
 
