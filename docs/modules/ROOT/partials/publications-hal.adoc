@@ -15,13 +15,13 @@ icon:list-ol[] Total publications: *78*
 [.grid.grid-2.gap-2]
 ====
 ____
-icon:file-alt[size=2x,role=text-primary] *28* Preprint / unpublished
+icon:newspaper[size=2x,role=text-primary] *28* Article in journal
 
 _35.9% of total_
 ____
 
 ____
-icon:newspaper[size=2x,role=text-primary] *28* Article in journal
+icon:file-alt[size=2x,role=text-primary] *28* Preprint / unpublished
 
 _35.9% of total_
 ____
@@ -54,7 +54,7 @@ ____
 
 === icon:unlock[] Access & Availability
 
-* icon:fingerprint[] Publications with DOI: *27* (34.6%)
+* icon:fingerprint[] Publications with DOI: *28* (35.9%)
 * icon:file-pdf[] Publications with PDF: *64* (82.1%)
 * icon:lock-open[] Open Access: *72* (92.3%)
 
@@ -93,6 +93,12 @@ _21 Preprint / unpublished, 17 Article in journal, 7 Conference paper, 1 Report_
 [.striped.publications,cols="4,2,2,1,1",options="header"]
 |===
 |Title |Authors |Type |WPs |Links
+
+|*Mixed precision strategies for preconditioned GMRES: a comprehensive analysis*
+|Alfredo Buttari, Xin Liu, Theo Mary et al.
+|Article in journal
+|xref:workpackages/wp3.adoc[WP3]
+|link:https://hal.science/hal-05071696v2[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05071696/document[icon:file-pdf[title=PDF]]
 
 |*Multiword matrix multiplication over large finite fields in floating-point arithmetic*
 |Jérémy Berthomieu, Stef Graillat, Dimitri Lesnoff et al.
@@ -327,12 +333,6 @@ _21 Preprint / unpublished, 17 Article in journal, 7 Conference paper, 1 Report_
 |Article in journal
 |xref:workpackages/wp3.adoc[WP3]
 |link:https://hal.science/hal-05019106v3[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05019106/document[icon:file-pdf[title=PDF]]
-
-|*Mixed precision strategies for preconditioned GMRES: a comprehensive analysis*
-|Alfredo Buttari, Xin Liu, Theo Mary et al.
-|Article in journal
-|xref:workpackages/wp3.adoc[WP3]
-|link:https://hal.science/hal-05071696v2[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05071696/document[icon:file-pdf[title=PDF]]
 
 |*Error-Controlled Mixed-Precision Cholesky Factorization with MX Microscaling Formats*
 |Abdurauf Abdurakhmanov, Theo Mary, Hatem Ltaief et al.
