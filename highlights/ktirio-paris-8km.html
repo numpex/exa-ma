@@ -510,8 +510,9 @@ MathJax.Hub.Config({
 <p><strong>Benchmark team.</strong> Cemosis at IRMA (Université de Strasbourg and CNRS).</p>
 </div>
 <div class="paragraph">
-<p>The run simulated <strong>207,624 buildings</strong> on a detailed mesh of <strong>68,207,038 triangles</strong>, split into <strong>32,768 partitions</strong>.
-It traced <strong>471,821,112 solar rays</strong> and took <strong>14 min 55 s</strong> of wall time on Discoverer, with field output disabled.</p>
+<p>This compute-only benchmark focused on some of the most expensive computational kernels in the urban energy simulation, including ray tracing for solar shading.
+The test case covered <strong>207,624 buildings</strong> on a detailed mesh of <strong>68,207,038 triangles</strong>, split into <strong>32,768 partitions</strong>.
+The benchmark traced <strong>471,821,112 solar rays</strong> and took <strong>14 min 55 s</strong> of wall time on Discoverer, with field output disabled.</p>
 </div>
 </div>
 </div>
@@ -639,7 +640,64 @@ The top level identifies the mesh partitions a ray may hit, and the bottom level
 </div>
 </div>
 <div class="sect1">
-<h2 id="_collaboration_and_sources"><a class="anchor" href="#_collaboration_and_sources"></a>4. Collaboration and sources</h2>
+<h2 id="_looking_ahead_to_climate_adaptation"><a class="anchor" href="#_looking_ahead_to_climate_adaptation"></a>4. Looking ahead to climate adaptation</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>On Discoverer, we have already run ensembles of hundreds of simulations using several thousand CPU cores in total.
+Our next targets are <strong>50,000 CPU cores for a single run</strong> and <strong>80,000 CPU cores across an ensemble</strong>, where many simulations run concurrently.
+On these larger configurations, we aim to run hundreds to thousands of city-scale simulations.
+For each scenario, we can vary uncertain inputs, such as weather, occupancy or building characteristics, and compare the range of outcomes across scenarios before choosing an adaptation measure.</p>
+</div>
+<div class="paragraph">
+<p>We are working on proofs of concept with partners in each of the groups below.
+These projects start from questions that the partners face in practice.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 75%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Who</th>
+<th class="tableblock halign-left valign-top">Example question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Local authorities</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Which neighbourhoods should we prioritise for trees or other cooling measures to reduce exposure during heatwaves?</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Electricity network operators</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Where and when could electricity demand peak on the grid as heat pump uptake and weather conditions change?</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Building portfolio managers and social housing providers</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Which buildings should we renovate first to reduce energy demand and improve summer comfort across the portfolio?</p></td>
+</tr>
+</tbody>
+</table>
+<div class="sect2">
+<h3 id="_extending_the_work_to_multiple_hazards"><a class="anchor" href="#_extending_the_work_to_multiple_hazards"></a>4.1. Extending the work to multiple hazards</h3>
+<div class="paragraph">
+<p>Our work so far has focused on building energy demand and exposure to heat and cold.
+For flooding, we can now prepare complex urban scenes and have initial numerical tools in Feel&#43;&#43; to simulate how water flows through streets and around buildings.
+We have also started examining how to model the effects of clay shrinkage and swelling on buildings and what data can be used to characterise local exposure.
+Our aim is to build on the proofs of concept to develop a climate service that helps partners compare adaptation options and improve resilience to multiple hazards.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="https://www.cemosis.fr/en/projects/flood/">FLOOD: urban flood simulation at Cemosis</a></p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_collaboration_and_sources"><a class="anchor" href="#_collaboration_and_sources"></a>5. Collaboration and sources</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Ktirio Urban Building is developed by Cemosis at the University of Strasbourg as the Urban Building pilot of the European HiDALGO2 Centre of Excellence.
@@ -668,7 +726,7 @@ This case builds on the topic introduced in Exa-MA’s earlier <a href="urban-me
 </div>
 </div>
 <div class="sect1">
-<h2 id="_acknowledgements"><a class="anchor" href="#_acknowledgements"></a>5. Acknowledgements</h2>
+<h2 id="_acknowledgements"><a class="anchor" href="#_acknowledgements"></a>6. Acknowledgements</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This work received funding through the HiDALGO2 Centre of Excellence from the EuroHPC Joint Undertaking and Poland, Germany, Spain, Hungary, France and Greece under grant agreement 101093457.
