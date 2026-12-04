@@ -1,47 +1,47 @@
-// Total publications: 78
+// Total publications: 79
 // tag::publication-metrics[]
-:exama-hal-total: 78
+:exama-hal-total: 79
 :exama-hal-journal: 28
-:exama-hal-conference: 17
-:exama-hal-preprints: 28
+:exama-hal-conference: 19
+:exama-hal-preprints: 27
 :exama-hal-other: 5
 // end::publication-metrics[]
 :sectnums!:
 
 == icon:chart-pie[] Overview
 
-icon:list-ol[] Total publications: *78*
+icon:list-ol[] Total publications: *79*
 
 [.grid.grid-2.gap-2]
 ====
 ____
 icon:newspaper[size=2x,role=text-primary] *28* Article in journal
 
-_35.9% of total_
+_35.4% of total_
 ____
 
 ____
-icon:file-alt[size=2x,role=text-primary] *28* Preprint / unpublished
+icon:file-alt[size=2x,role=text-primary] *27* Preprint / unpublished
 
-_35.9% of total_
+_34.2% of total_
 ____
 
 ____
-icon:users[size=2x,role=text-primary] *17* Conference paper
+icon:users[size=2x,role=text-primary] *19* Conference paper
 
-_21.8% of total_
+_24.1% of total_
 ____
 
 ____
 icon:file-text[size=2x,role=text-primary] *2* Report
 
-_2.6% of total_
+_2.5% of total_
 ____
 
 ____
 icon:image[size=2x,role=text-primary] *2* Poster
 
-_2.6% of total_
+_2.5% of total_
 ____
 
 ____
@@ -54,13 +54,13 @@ ____
 
 === icon:unlock[] Access & Availability
 
-* icon:fingerprint[] Publications with DOI: *28* (35.9%)
-* icon:file-pdf[] Publications with PDF: *64* (82.1%)
-* icon:lock-open[] Open Access: *72* (92.3%)
+* icon:fingerprint[] Publications with DOI: *29* (36.7%)
+* icon:file-pdf[] Publications with PDF: *64* (81.0%)
+* icon:lock-open[] Open Access: *72* (91.1%)
 
 === icon:flask[] By Scientific Domain
 
-* icon:atom[] 0.info: *91*
+* icon:atom[] 0.info: *92*
 * icon:atom[] 0.math: *58*
 * icon:atom[] 1.math.math-na: *25*
 * icon:atom[] 1.info.info-na: *15*
@@ -70,7 +70,7 @@ ____
 
 Counts include proposed assignments from a read-only HAL/Zotero dry run. A publication may appear in several WPs; no proposal changes Zotero.
 
-*32* publications have no WP assignment or proposal; *4* records need duplicate review.
+*33* publications have no WP assignment or proposal; *5* records need duplicate review.
 
 [cols="1,1,1",options="header"]
 |===
@@ -86,9 +86,9 @@ Counts include proposed assignments from a read-only HAL/Zotero dry run. A publi
 
 == 2026
 
-_46 publications_
+_47 publications_
 
-_21 Preprint / unpublished, 17 Article in journal, 7 Conference paper, 1 Report_
+_20 Preprint / unpublished, 17 Article in journal, 9 Conference paper, 1 Report_
 
 [.striped.publications,cols="4,2,2,1,1",options="header"]
 |===
@@ -190,6 +190,12 @@ _21 Preprint / unpublished, 17 Article in journal, 7 Conference paper, 1 Report_
 |
 |link:https://hal.science/hal-05734346v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05734346/document[icon:file-pdf[title=PDF]]
 
+|*Ktirio Urban Building: Reproducible Scenario-Based Urban Energy Ensembles with MPI and Streaming Statistics*
+|Juliette Antonczak, Vincent Chabannes, Javier Cladellas et al.
+|Conference paper
+|Needs duplicate review
+|link:https://hal.science/hal-05893890v1[icon:external-link-alt[title=HAL]]
+
 |*Mixed Precision Augmented GMRES*
 |Yongseok Jang, Pierre Jolivet, Theo Mary
 |Article in journal
@@ -214,6 +220,12 @@ _21 Preprint / unpublished, 17 Article in journal, 7 Conference paper, 1 Report_
 |xref:workpackages/wp3.adoc[WP3]
 |link:https://hal.science/hal-05677812v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05677812/document[icon:file-pdf[title=PDF]]
 
+|*Layered Reproducibility for High-Performance Computing Applications: The Feel++ and Ktirio Urban Buildings Case Study*
+|Javier Cladellas, Vincent Chabannes, Christophe Prud'Homme
+|Conference paper
+|
+|link:https://hal.science/hal-05845796v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05845796/document[icon:file-pdf[title=PDF]]
+
 |*Comparison of numerical coupling strategies in time-harmonic elasto-acoustic simulations*
 |Pierre Dubois, Hélène Barucq, Florian Faucher et al.
 |Conference paper
@@ -237,12 +249,6 @@ _21 Preprint / unpublished, 17 Article in journal, 7 Conference paper, 1 Report_
 |Preprint / unpublished
 |xref:workpackages/wp3.adoc[WP3]
 |link:https://hal.science/hal-05640144v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05640144/document[icon:file-pdf[title=PDF]]
-
-|*Layered Reproducibility for High-Performance Computing Applications: The Feel++ and Ktirio Urban Buildings Case Study*
-|Javier Cladellas, Vincent Chabannes, Christophe Prud'Homme
-|Preprint / unpublished
-|
-|link:https://hal.science/hal-05845796v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05845796/document[icon:file-pdf[title=PDF]]
 
 |*Mixed Precision Perturbation Analysis of Two-Level Domain Decomposition Preconditioners*
 |Tom Caruso, Pierre Jolivet, Theo Mary et al.
