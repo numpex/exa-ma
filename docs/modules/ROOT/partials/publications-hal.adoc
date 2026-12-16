@@ -1,8 +1,8 @@
-// Total publications: 79
+// Total publications: 80
 // tag::publication-metrics[]
-:exama-hal-total: 79
+:exama-hal-total: 80
 :exama-hal-journal: 28
-:exama-hal-conference: 19
+:exama-hal-conference: 20
 :exama-hal-preprints: 27
 :exama-hal-other: 5
 // end::publication-metrics[]
@@ -10,26 +10,26 @@
 
 == icon:chart-pie[] Overview
 
-icon:list-ol[] Total publications: *79*
+icon:list-ol[] Total publications: *80*
 
 [.grid.grid-2.gap-2]
 ====
 ____
 icon:newspaper[size=2x,role=text-primary] *28* Article in journal
 
-_35.4% of total_
+_35.0% of total_
 ____
 
 ____
 icon:file-alt[size=2x,role=text-primary] *27* Preprint / unpublished
 
-_34.2% of total_
+_33.8% of total_
 ____
 
 ____
-icon:users[size=2x,role=text-primary] *19* Conference paper
+icon:users[size=2x,role=text-primary] *20* Conference paper
 
-_24.1% of total_
+_25.0% of total_
 ____
 
 ____
@@ -47,21 +47,21 @@ ____
 ____
 icon:user-graduate[size=2x,role=text-primary] *1* HDR
 
-_1.3% of total_
+_1.2% of total_
 ____
 
 ====
 
 === icon:unlock[] Access & Availability
 
-* icon:fingerprint[] Publications with DOI: *29* (36.7%)
-* icon:file-pdf[] Publications with PDF: *64* (81.0%)
-* icon:lock-open[] Open Access: *72* (91.1%)
+* icon:fingerprint[] Publications with DOI: *29* (36.2%)
+* icon:file-pdf[] Publications with PDF: *64* (80.0%)
+* icon:lock-open[] Open Access: *72* (90.0%)
 
 === icon:flask[] By Scientific Domain
 
 * icon:atom[] 0.info: *92*
-* icon:atom[] 0.math: *58*
+* icon:atom[] 0.math: *59*
 * icon:atom[] 1.math.math-na: *25*
 * icon:atom[] 1.info.info-na: *15*
 * icon:atom[] 1.info.info-ms: *11*
@@ -70,7 +70,7 @@ ____
 
 Counts include proposed assignments from a read-only HAL/Zotero dry run. A publication may appear in several WPs; no proposal changes Zotero.
 
-*33* publications have no WP assignment or proposal; *5* records need duplicate review.
+*34* publications have no WP assignment or proposal; *5* records need duplicate review.
 
 [cols="1,1,1",options="header"]
 |===
@@ -86,13 +86,19 @@ Counts include proposed assignments from a read-only HAL/Zotero dry run. A publi
 
 == 2026
 
-_47 publications_
+_48 publications_
 
-_20 Preprint / unpublished, 17 Article in journal, 9 Conference paper, 1 Report_
+_20 Preprint / unpublished, 17 Article in journal, 10 Conference paper, 1 Report_
 
 [.striped.publications,cols="4,2,2,1,1",options="header"]
 |===
 |Title |Authors |Type |WPs |Links
+
+|*Inertial oscillations and mode identification with numerical Green's kernels*
+|Florian Faucher, Ha Pham, Damien Fournier et al.
+|Conference paper
+|
+|link:https://inria.hal.science/hal-05911128v1[icon:external-link-alt[title=HAL]]
 
 |*Mixed precision strategies for preconditioned GMRES: a comprehensive analysis*
 |Alfredo Buttari, Xin Liu, Theo Mary et al.
