@@ -94,6 +94,12 @@ _20 Preprint / unpublished, 17 Article in journal, 10 Conference paper, 1 Report
 |===
 |Title |Authors |Type |WPs |Links
 
+|*Mixed precision Newton's method for optimization*
+|Nicolas Brisebarre, Giuseppe Carrino, Theo Mary et al.
+|Preprint / unpublished
+|xref:workpackages/wp3.adoc[WP3]
+|link:https://hal.science/hal-05677812v2[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05677812/document[icon:file-pdf[title=PDF]]
+
 |*Inertial oscillations and mode identification with numerical Green's kernels*
 |Florian Faucher, Ha Pham, Damien Fournier et al.
 |Conference paper
@@ -219,12 +225,6 @@ _20 Preprint / unpublished, 17 Article in journal, 10 Conference paper, 1 Report
 |Preprint / unpublished
 |
 |link:https://hal.science/hal-05692733v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05692733/document[icon:file-pdf[title=PDF]]
-
-|*Mixed precision Newton's method for optimization*
-|Nicolas Brisebarre, Giuseppe Carrino, Theo Mary et al.
-|Preprint / unpublished
-|xref:workpackages/wp3.adoc[WP3]
-|link:https://hal.science/hal-05677812v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05677812/document[icon:file-pdf[title=PDF]]
 
 |*Layered Reproducibility for High-Performance Computing Applications: The Feel++ and Ktirio Urban Buildings Case Study*
 |Javier Cladellas, Vincent Chabannes, Christophe Prud'Homme
