@@ -1,7 +1,7 @@
-// Total publications: 80
+// Total publications: 81
 // tag::publication-metrics[]
-:exama-hal-total: 80
-:exama-hal-journal: 28
+:exama-hal-total: 81
+:exama-hal-journal: 29
 :exama-hal-conference: 20
 :exama-hal-preprints: 27
 :exama-hal-other: 5
@@ -10,26 +10,26 @@
 
 == icon:chart-pie[] Overview
 
-icon:list-ol[] Total publications: *80*
+icon:list-ol[] Total publications: *81*
 
 [.grid.grid-2.gap-2]
 ====
 ____
-icon:newspaper[size=2x,role=text-primary] *28* Article in journal
+icon:newspaper[size=2x,role=text-primary] *29* Article in journal
 
-_35.0% of total_
+_35.8% of total_
 ____
 
 ____
 icon:file-alt[size=2x,role=text-primary] *27* Preprint / unpublished
 
-_33.8% of total_
+_33.3% of total_
 ____
 
 ____
 icon:users[size=2x,role=text-primary] *20* Conference paper
 
-_25.0% of total_
+_24.7% of total_
 ____
 
 ____
@@ -54,16 +54,16 @@ ____
 
 === icon:unlock[] Access & Availability
 
-* icon:fingerprint[] Publications with DOI: *29* (36.2%)
-* icon:file-pdf[] Publications with PDF: *64* (80.0%)
-* icon:lock-open[] Open Access: *72* (90.0%)
+* icon:fingerprint[] Publications with DOI: *29* (35.8%)
+* icon:file-pdf[] Publications with PDF: *65* (80.2%)
+* icon:lock-open[] Open Access: *73* (90.1%)
 
 === icon:flask[] By Scientific Domain
 
-* icon:atom[] 0.info: *92*
-* icon:atom[] 0.math: *59*
-* icon:atom[] 1.math.math-na: *25*
-* icon:atom[] 1.info.info-na: *15*
+* icon:atom[] 0.info: *93*
+* icon:atom[] 0.math: *60*
+* icon:atom[] 1.math.math-na: *26*
+* icon:atom[] 1.info.info-na: *16*
 * icon:atom[] 1.info.info-ms: *11*
 
 == Proposed WP distribution
@@ -76,8 +76,8 @@ Counts include proposed assignments from a read-only HAL/Zotero dry run. A publi
 |===
 |WP |Confirmed |Proposed
 |xref:workpackages/wp1.adoc[WP1] |5 |3
-|xref:workpackages/wp2.adoc[WP2] |6 |1
-|xref:workpackages/wp3.adoc[WP3] |22 |5
+|xref:workpackages/wp2.adoc[WP2] |6 |2
+|xref:workpackages/wp3.adoc[WP3] |22 |6
 |xref:workpackages/wp4.adoc[WP4] |0 |2
 |xref:workpackages/wp5.adoc[WP5] |4 |1
 |xref:workpackages/wp6.adoc[WP6] |0 |0
@@ -86,9 +86,9 @@ Counts include proposed assignments from a read-only HAL/Zotero dry run. A publi
 
 == 2026
 
-_48 publications_
+_49 publications_
 
-_20 Preprint / unpublished, 17 Article in journal, 10 Conference paper, 1 Report_
+_20 Preprint / unpublished, 18 Article in journal, 10 Conference paper, 1 Report_
 
 [.striped.publications,cols="4,2,2,1,1",options="header"]
 |===
@@ -106,17 +106,17 @@ _20 Preprint / unpublished, 17 Article in journal, 10 Conference paper, 1 Report
 |
 |link:https://inria.hal.science/hal-05911128v1[icon:external-link-alt[title=HAL]]
 
+|*Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers*
+|Victorita Dolean, Daria Hrebenshchykova, Stéphane Lanteri et al.
+|Preprint / unpublished
+|xref:workpackages/wp2.adoc[WP2] (proposed), xref:workpackages/wp3.adoc[WP3] (proposed)
+|link:https://hal.science/hal-05915971v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05915971/document[icon:file-pdf[title=PDF]]
+
 |*Mixed precision strategies for preconditioned GMRES: a comprehensive analysis*
 |Alfredo Buttari, Xin Liu, Theo Mary et al.
 |Article in journal
 |xref:workpackages/wp3.adoc[WP3]
 |link:https://hal.science/hal-05071696v2[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05071696/document[icon:file-pdf[title=PDF]]
-
-|*Multiword matrix multiplication over large finite fields in floating-point arithmetic*
-|Jérémy Berthomieu, Stef Graillat, Dimitri Lesnoff et al.
-|Preprint / unpublished
-|
-|link:https://hal.science/hal-04917201v4[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-04917201/document[icon:file-pdf[title=PDF]]
 
 |*Adaptive Precision Incomplete Matrix Factorization*
 |Andrew Lister, Theo Mary, Jennifer Scott
@@ -375,6 +375,12 @@ _20 Preprint / unpublished, 17 Article in journal, 10 Conference paper, 1 Report
 |Article in journal
 |xref:workpackages/wp3.adoc[WP3] (proposed), xref:workpackages/wp7.adoc[WP7] (proposed)
 |link:https://hal.science/hal-05651002v2[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05651002/document[icon:file-pdf[title=PDF]]
+
+|*Multiword matrix multiplication over large finite fields in floating-point arithmetic*
+|Jérémy Berthomieu, Stef Graillat, Dimitri Lesnoff et al.
+|Article in journal
+|
+|link:https://hal.science/hal-04917201v4[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-04917201/document[icon:file-pdf[title=PDF]]
 
 |*Bayesian and Partition-Based Optimization for Hyperparameter Optimization of LLM Fine-Tuning*
 |Nathan Davouse, El-Ghazali Talbi
