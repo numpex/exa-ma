@@ -23,6 +23,7 @@
     "prose": "write-good --parse **/*.adoc",
     "start": "http-server public/ -d -i",
     "antora": "antora --stacktrace generate --cache-dir cache --clean site.yml",
+    "check:search": "node scripts/check-search.mjs",
     "clean-cache": "rm -rf cache/ui && echo 'UI cache cleared. Content cache retained.'",
     "clean-cache-all": "rm -rf cache && echo 'All caches cleared.'",
     "build": "npm run clean-cache && npm run antora",
@@ -30,10 +31,11 @@
     "linkcheck": "broken-link-checker --filter-level 3 --recursive --verbose"
   },
   "dependencies": {
-    "@antora/cli": "^3.1.14",
+    "@antora/cli": "3.2.3",
     "@antora/collector-extension": "^1.0.2",
-    "@antora/site-generator-default": "^3.1.14",
+    "@antora/site-generator-default": "3.2.3",
     "@asciidoctor/core": "^2.2.8",
+    "@feelpp/antora-extensions": "1.3.0",
     "asciidoctor": "^2.2.8",
     "asciidoctor-jupyter": "^0.7.0",
     "asciidoctor-kroki": "^0.18.1",

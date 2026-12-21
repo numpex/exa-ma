@@ -51,12 +51,15 @@ jobs:
           git commit -m "chore: update harvested partials [docs skip]"
           git push
         fi
-    - name: Build
+    - uses: actions/setup-node@v7
+      with:
+        node-version: '22'
+        cache: npm
+    - name: Build and verify full-text search
       run: |
-        npm install
-        # Clear UI cache to ensure latest UI bundle is used
-        rm -rf cache/ui
-        npm run antora
+        npm ci
+        npm run build
+        npm run check:search
     - name: Stage the v3.0.0 PDF collection
       shell: bash
       run: |
