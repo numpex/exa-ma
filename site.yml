@@ -20,6 +20,9 @@ output:
 antora:
   extensions:
   - '@antora/collector-extension'
+  - require: '@feelpp/antora-extensions/src/pagefind'
+    pagefind:
+      force_language: en
 asciidoc:
   extensions:
   - 'asciidoctor-kroki'

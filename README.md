@@ -29,17 +29,25 @@ The documentation is built using [Antora](https://antora.org/) with the [Feel++ 
 
 ### Prerequisites
 
-- Node.js (v16 or later)
+- Node.js 22 (as in CI)
 - npm
+- Python 3.11 and uv for the event archives and training catalog
 
 ### Quick Start
 
 ```bash
-# Install dependencies
-npm install
+# Install the locked JavaScript dependencies
+npm ci
+
+# Generate the local event and training partials from the project data
+uv venv
+uv pip install -e .
+.venv/bin/exa-ma-harvest news
+.venv/bin/exa-ma-harvest training
 
 # Build the documentation
 npm run antora
+npm run check:search
 
 # Serve locally
 npm start
@@ -47,10 +55,15 @@ npm start
 
 ### Available Scripts
 
-- `npm run antora` - Build the documentation site
+- `npm run antora` - Build the site with Antora 3.2.3 and index the published pages with Pagefind
+- `npm run check:search` - Check the index against the sitemap and verify section links under `/exa-ma/`
 - `npm run clean-cache` - Clear the Antora cache (UI bundle, content cache)
 - `npm run validate` - Validate cross-references
 - `npm start` - Serve the built site locally
+
+Publish `public/pagefind/` alongside the HTML. To check a nested page, open the
+Feel++ framework page, search for `encapsulating` and follow the result to
+the Containers section. On a phone, open the navigation menu first.
 
 ## Troubleshooting
 

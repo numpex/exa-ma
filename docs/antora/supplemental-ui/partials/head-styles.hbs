@@ -9,6 +9,32 @@
 
 <!-- Custom badge styles for external partners -->
 <style>
+/* The Exa-MA search box sits next to the right edge of the header. */
+@media screen and (min-width: 1024px) {
+    .navbar-template-project .search-results.pagefind-results {
+        left: auto;
+        right: 0;
+    }
+
+    /* Fit section backgrounds between the sidebars, including on catalog pages. */
+    body.alternating-sections main.article article.doc > .sect1,
+    article.doc .openblock:is(.section-gray, .section-white) {
+        margin-inline: 0;
+        padding-inline: 2rem;
+    }
+
+    .docs-cards-layout .doc h2.cards-group-title {
+        margin-inline: 0;
+        padding-inline: 0;
+    }
+
+    body.alternating-sections main.article article.doc:only-child > .sect1,
+    article.doc:only-child .openblock:is(.section-gray, .section-white) {
+        /* Override the shared UI's important viewport-based inset on pages without a TOC. */
+        padding-inline: 1rem !important;
+    }
+}
+
 .badge {
     display: inline-block;
     padding: 0.25em 0.5em;
