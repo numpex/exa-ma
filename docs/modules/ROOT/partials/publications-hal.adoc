@@ -110,7 +110,7 @@ _20 Preprint / unpublished, 18 Article in journal, 10 Conference paper, 1 Report
 |Victorita Dolean, Daria Hrebenshchykova, Stéphane Lanteri et al.
 |Preprint / unpublished
 |xref:workpackages/wp2.adoc[WP2] (proposed), xref:workpackages/wp3.adoc[WP3] (proposed)
-|link:https://hal.science/hal-05915971v1[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05915971/document[icon:file-pdf[title=PDF]]
+|link:https://hal.science/hal-05915971v2[icon:external-link-alt[title=HAL]] link:https://hal.science/hal-05915971/document[icon:file-pdf[title=PDF]]
 
 |*Mixed precision strategies for preconditioned GMRES: a comprehensive analysis*
 |Alfredo Buttari, Xin Liu, Theo Mary et al.
